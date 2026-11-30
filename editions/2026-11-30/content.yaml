@@ -1,0 +1,103 @@
+# The Kapoor Daily — Monday, 30 November 2026 (Edition No. 34).
+# Researched 2026-11-30 ~06:06–06:15 EST via web search.
+
+edition:
+  date: 2026-11-30
+  number: 34
+  researched_at: "2026-11-30T06:15:00-05:00"
+  research_window: "Primarily 27–30 Nov 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Futures readings vary widely by source and time (Nasdaq-100 from +0.1% to +1.2% this morning). We use Yahoo Finance's 3 a.m. PT reading and note the spread."
+    - "Last week's weekly gains are cited as 5.6% or 5.7% for the S&P 500. We keep 5.6% from Saturday's edition."
+
+lead: month-end-monday
+
+market_snapshot:
+  - {label: "Nasdaq-100 fut.", value: "≈+1.2%", change: "range +0.1% to +1.3%", as_of: "Mon 30 Nov early, futures", src: "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"}
+  - {label: "S&P 500 fut.",   value: "≈+0.6%",  change: "—", as_of: "Mon 30 Nov early, futures", src: "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"}
+  - {label: "S&P 500",   value: "7,297.49",  change: "+5.6% wk", as_of: "Fri 27 Nov close", src: "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html"}
+  - {label: "30-yr mortgage", value: "7.28%", change: "latest found", as_of: "Freddie Mac, 19 Nov", src: "https://www.globenewswire.com/news-release/2026/11/19/3406994/0/en/mortgage-rates-average-7-28.html"}
+
+graphics: {}
+
+stories:
+  - id: month-end-monday
+    section: brief
+    kind: news
+    headline: "Futures extend last week's rebound on November's last day, with month-end flows, Huang's Senate hearing and Friday's jobs report ahead"
+    dek: "Nasdaq-100 futures are up about 1.2% early, though estimates range widely. The Fed is in its pre-meeting blackout."
+    summary: >-
+      Futures rose in premarket trading after the S&P 500's best week since April 2025. One analyst warns that month-end
+      rebalancing could add volatility and that index futures remain below short-term resistance. Congressional
+      hearings involving Nvidia's Jensen Huang this week are a source of uncertainty for chip stocks. ISM manufacturing
+      is due Tuesday and the November jobs report Friday, the last major data before the 9 December Fed decision.
+    why: "How the market closes November shapes the narrative going into a likely rate hike."
+    me: "Your chip holdings (AMD, AVGO) remain sensitive to Huang headlines. Friday's jobs data matters for all your holdings."
+    inference: "Our read: month-end flows make today's moves a weak signal. Friday's jobs report is the real test."
+    event_date: 2026-11-30
+    sources:
+      - {name: "Yahoo Finance — Futures rise as stocks look to build on last week's gains", url: "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html", published: "2026-11-30"}
+      - {name: "FxBrokerTrust — US stock futures rise; dip buyers must prove the rebound", url: "https://www.fxbrokertrust.com/insights/us-stock-futures-rise-dip-buyers-must-prove-the-rebound", published: "2026-11-30"}
+      - {name: "Newsquawk — Daily US opening news, 30 November 2026", url: "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---30th-november-2026", published: "2026-11-30"}
+    scores: {personal: 8, impact: 7, magnitude: 6, timeliness: 10, actionability: 3}
+    tickers: [AMD, AVGO, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Data: the November jobs report on Friday is the last big release before the Fed's 8–9 December meeting.", src: "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---30th-november-2026", published: "2026-11-30"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Huang hearing this week."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Marvell reports Tuesday."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "ISM manufacturing Tuesday."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Jobs Friday."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Tech futures higher."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "Weekly re-check tomorrow."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Tech futures higher."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "Weekly disclosure today, if any."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Tech futures higher."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Withdrew 2026 guidance on 16 Nov."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "Weekly re-check tomorrow."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P futures higher."}
+  exposure_note: "Observation, not advice: November closes today. Your month-end statement will show how much of the mid-month drawdown last week's rebound recovered."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The last confirmed 30-year rate is 7.28% (19 Nov). The next survey is Thursday."
+  sources:
+    - {name: "Freddie Mac — 7.28%", url: "https://www.globenewswire.com/news-release/2026/11/19/3406994/0/en/mortgage-rates-average-7-28.html", published: "2026-11-19"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Futures are extending last week's rebound on the last day of November."
+    - "Huang's Senate hearing and Marvell's results are this week's chip events."
+    - "Friday's jobs report is the last big data before the Fed."
+  two_opportunities:
+    - title: "Month-end statement"
+      detail: "Pull your November statement after today's close."
+    - title: "Rate check Thursday"
+      detail: "Freddie Mac's survey comes out Thursday."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address the Fed outlook for your holdings. No trade suggested."
+  upcoming:
+    - {date: "Tue 1 Dec",  event: "ISM manufacturing · Marvell after close"}
+    - {date: "Thu 3 Dec",  event: "ISM services · Freddie Mac rates"}
+    - {date: "Fri 4 Dec",  event: "November jobs report"}
+    - {date: "Wed 9 Dec",  event: "Fed decision"}
+    - {date: "18 Dec",     event: "Steyr Motors tender offer closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
