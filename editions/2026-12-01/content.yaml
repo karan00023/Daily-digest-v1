@@ -1,0 +1,103 @@
+# The Kapoor Daily — Tuesday, 1 December 2026 (Edition No. 35).
+# Researched 2026-12-01 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-01
+  number: 35
+  researched_at: "2026-12-01T06:15:00-05:00"
+  research_window: "Primarily 30 Nov–1 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "We found no reliable premarket reading for this morning, so no futures are shown."
+    - "Broadcom's +4.7% comes from one closing recap. It isn't confirmed by a second source."
+
+lead: november-closes
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,344.73",  change: "+0.6% (−3.11% Nov)", as_of: "Mon 30 Nov close", src: "https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-monday-11-30-2026"}
+  - {label: "Nasdaq",    value: "24,479.21", change: "+1.4% (−3.77% Nov)", as_of: "Mon 30 Nov close", src: "https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-monday-11-30-2026"}
+  - {label: "Dow",       value: "50,823.73", change: "+0.1% (−1.83% Nov)", as_of: "Mon 30 Nov close", src: "https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-monday-11-30-2026"}
+  - {label: "30-yr mortgage", value: "7.28%", change: "latest found", as_of: "Freddie Mac, 19 Nov", src: "https://www.globenewswire.com/news-release/2026/11/19/3406994/0/en/mortgage-rates-average-7-28.html"}
+
+graphics: {}
+
+stories:
+  - id: november-closes
+    section: brief
+    kind: news
+    headline: "Stocks close November with monthly losses despite a late rally: the S&P 500 fell 3.1% and the Nasdaq 3.8% in a month of AI turmoil"
+    dek: "Monday's session added 0.6% for the S&P and 1.4% for the Nasdaq, with Broadcom up about 4.7%."
+    summary: >-
+      The S&P 500 closed at 7,344.73 and the Nasdaq at 24,479.21 on Monday, but both finished November down: the S&P by
+      3.11%, the Nasdaq by 3.77% and the Dow by 1.83%. The month included a correction, Nvidia's CEO leaving and being
+      reinstated, an SEC probe, a record Anthropic IPO and a three-year high in core inflation. Gains on Monday were
+      narrow, as decliners outnumbered advancers. December opens with ISM manufacturing today, Marvell's results after
+      the close, and the jobs report on Friday.
+    why: "The late rebound narrowed November's losses, but leadership is still concentrated in a few chip names."
+    me: "Broadcom (AVGO), one of your holdings, led Monday's chip gains. Your November statement should show a loss, but smaller than at mid-month."
+    inference: "Our read: narrow breadth on up days is a caution sign, not proof the rally is over."
+    event_date: 2026-11-30
+    sources:
+      - {name: "WTOP (AP) — How major US stock indexes fared, 30 Nov 2026", url: "https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-monday-11-30-2026", published: "2026-11-30"}
+      - {name: "Closing Look — Monday, 30 November 2026", url: "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026", published: "2026-11-30"}
+    scores: {personal: 9, impact: 7, magnitude: 6, timeliness: 10, actionability: 3}
+    tickers: [AVGO, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Breadth: decliners outnumbered advancers on Monday, and mid- and small-cap indexes slipped.", src: "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026", published: "2026-11-30"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Chips led Monday. Marvell tonight."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "≈+4.7% Monday (one recap)."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "ISM manufacturing today."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Jobs Friday."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Nasdaq +1.4% Monday."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq +1.4% Monday."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Nasdaq +1.4% Monday."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Withdrew 2026 guidance on 16 Nov."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 −3.11% for November."}
+  exposure_note: "Observation, not advice: the Nasdaq (−3.8%) fell more than the Dow (−1.8%) in November. A tech-heavy portfolio like yours would typically track closer to the Nasdaq."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The last confirmed 30-year rate is 7.28% (19 Nov). The next survey is Thursday."
+  sources:
+    - {name: "Freddie Mac — 7.28%", url: "https://www.globenewswire.com/news-release/2026/11/19/3406994/0/en/mortgage-rates-average-7-28.html", published: "2026-11-19"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "The S&P 500 fell 3.1% in November despite last week's rebound."
+    - "Broadcom led Monday's chip gains."
+    - "ISM manufacturing is out today, Marvell reports tonight, and jobs come Friday."
+  two_opportunities:
+    - title: "November statement"
+      detail: "Compare your month's change with the Nasdaq's −3.8% and the S&P's −3.1%."
+    - title: "Rate check Thursday"
+      detail: "Freddie Mac's survey comes out Thursday."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address your tech concentration directly. No trade suggested."
+  upcoming:
+    - {date: "Tue 1 Dec",  event: "ISM manufacturing · Marvell after close"}
+    - {date: "Thu 3 Dec",  event: "ISM services · Freddie Mac rates"}
+    - {date: "Fri 4 Dec",  event: "November jobs report"}
+    - {date: "Wed 9 Dec",  event: "Fed decision"}
+    - {date: "18 Dec",     event: "Steyr Motors tender offer closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
