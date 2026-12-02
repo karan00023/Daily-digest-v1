@@ -1,0 +1,104 @@
+# The Kapoor Daily — Wednesday, 2 December 2026 (Edition No. 36).
+# Researched 2026-12-02 ~06:06–06:15 EST via web search.
+
+edition:
+  date: 2026-12-02
+  number: 36
+  researched_at: "2026-12-02T06:15:00-05:00"
+  research_window: "Primarily 1–2 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Marvell's after-hours move is reported as −4.4% to −6%, depending on the time quoted. After-hours trading is thin."
+    - "One outlet's closing figures differ slightly from AP's. We use AP's."
+
+lead: december-opens
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,404.20",  change: "+0.8%", as_of: "Tue 1 Dec close", src: "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-1-2026"}
+  - {label: "Nasdaq",    value: "24,800.05", change: "+1.3%", as_of: "Tue 1 Dec close", src: "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-1-2026"}
+  - {label: "Dow",       value: "50,935.33", change: "+0.2%", as_of: "Tue 1 Dec close", src: "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-1-2026"}
+  - {label: "ISM mfg.",  value: "55.4",      change: "vs 55.0 est.", as_of: "ISM, November", src: "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"}
+  - {label: "30-yr mortgage", value: "7.28%", change: "latest found", as_of: "Freddie Mac, 19 Nov", src: "https://www.globenewswire.com/news-release/2026/11/19/3406994/0/en/mortgage-rates-average-7-28.html"}
+
+graphics: {}
+
+stories:
+  - id: december-opens
+    section: brief
+    kind: news
+    headline: "Stocks open December with a third straight gain as chip names surge; Marvell beats but slips after hours on Lumentum dilution worries"
+    dek: "The S&P 500 rose 0.8% to 7,404.20. ISM manufacturing held at 55.4 with prices paid easing to 70.2."
+    summary: >-
+      The Nasdaq led with a 1.3% gain on semiconductor and AI strength, and the S&P 500 posted its first three-day
+      winning streak since before Halloween. November's ISM manufacturing index came in at 55.4, above the 55.0
+      forecast, its 11th month in expansion; the prices-paid index fell 5 points to 70.2. After the close, Marvell
+      reported revenue of $3.16 billion and EPS of $1.11, slightly above estimates, and guided to $3.9 billion. But its
+      shares fell about 5–6% after hours, with commentators citing dilution from its all-stock Lumentum deal.
+    why: "Easing factory price pressure is welcome ahead of the Fed, and the chip rally is broadening beyond Nvidia."
+    me: "Your AMD and AVGO positions shared in the chip rally. Marvell is a networking peer of Broadcom, so watch any read-across today."
+    inference: "Our read: the drop in prices paid is the most Fed-relevant detail today. It won't stop a December hike, but it may soften the outlook for 2027."
+    event_date: 2026-12-01
+    sources:
+      - {name: "WTOP (AP) — How major US stock indexes fared, 1 Dec 2026", url: "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-1-2026", published: "2026-12-01"}
+      - {name: "PR Newswire — Manufacturing PMI at 55.4%; November 2026 ISM report", url: "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html", published: "2026-12-01"}
+      - {name: "Benzinga — Marvell moves lower after mixed Q3 despite data center strength", url: "https://www.benzinga.com/markets/earnings/26/12/63775025/marvell-stock-moves-lower-after-mixed-q3-results-despite-data-center-strength", published: "2026-12-01"}
+    scores: {personal: 8, impact: 7, magnitude: 6, timeliness: 10, actionability: 3}
+    tickers: [AMD, AVGO, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Oil jumped on Tuesday, per one closing report.", src: "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/", published: "2026-12-01"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Chips led Tuesday."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Marvell slipped after hours. Possible read-across."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "ISM 55.4, still expanding."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Jobs Friday."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Nasdaq +1.3% Tuesday."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq +1.3% Tuesday."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "AI names rose Tuesday."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Withdrew 2026 guidance on 16 Nov."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 +0.8% Tuesday."}
+  exposure_note: "Observation, not advice: three straight up days have recovered part of November's drop, and the jobs report on Friday is the next test."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The last confirmed 30-year rate is 7.28% (19 Nov). The next survey is tomorrow."
+  sources:
+    - {name: "Freddie Mac — 7.28%", url: "https://www.globenewswire.com/news-release/2026/11/19/3406994/0/en/mortgage-rates-average-7-28.html", published: "2026-11-19"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Stocks rose for a third day, led by chips."
+    - "ISM manufacturing held at 55.4, and prices paid eased to 70.2."
+    - "Marvell beat but fell after hours on dilution worries."
+  two_opportunities:
+    - title: "Rate check tomorrow"
+      detail: "Freddie Mac's survey is out Thursday. Compare it with 7.28%."
+    - title: "Jobs-report prep"
+      detail: "Payrolls are expected at 80,000–90,000 on Friday."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address your tech concentration directly. No trade suggested."
+  upcoming:
+    - {date: "Thu 3 Dec",  event: "ISM services · Freddie Mac rates"}
+    - {date: "Fri 4 Dec",  event: "November jobs report"}
+    - {date: "Wed 9 Dec",  event: "Fed decision"}
+    - {date: "18 Dec",     event: "Steyr Motors tender offer closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
