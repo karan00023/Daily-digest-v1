@@ -1,0 +1,102 @@
+# The Kapoor Daily — Thursday, 3 December 2026 (Edition No. 37).
+# Researched 2026-12-03 ~06:06–06:15 EST via web search.
+
+edition:
+  date: 2026-12-03
+  number: 37
+  researched_at: "2026-12-03T06:15:00-05:00"
+  research_window: "Primarily 2–3 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "One recap puts the S&P 500 at 7,418.40 (+0.19%), but AP and most others report 7,401.26. We use AP's figure."
+    - "We couldn't find the November ADP private payrolls report, so it isn't covered."
+    - "Nvidia's −3% and the subject of Huang's testimony come from one market brief and aren't confirmed by a second source."
+
+lead: rotation-huang
+
+market_snapshot:
+  - {label: "Dow",       value: "51,257.32", change: "+0.63%", as_of: "Wed 2 Dec close", src: "https://krmg.com/2026/12/02/how-major-us-stock-indexes-fared-wednesday-12-2-2026/"}
+  - {label: "S&P 500",   value: "7,401.26",  change: "−0.04%", as_of: "Wed 2 Dec close", src: "https://krmg.com/2026/12/02/how-major-us-stock-indexes-fared-wednesday-12-2-2026/"}
+  - {label: "Nasdaq",    value: "24,689.01", change: "≈−0.4%", as_of: "Wed 2 Dec close", src: "https://krmg.com/2026/12/02/how-major-us-stock-indexes-fared-wednesday-12-2-2026/"}
+  - {label: "30-yr mortgage", value: "7.28%", change: "new reading today", as_of: "Freddie Mac, 19 Nov", src: "https://www.globenewswire.com/news-release/2026/11/19/3406994/0/en/mortgage-rates-average-7-28.html"}
+
+graphics: {}
+
+stories:
+  - id: rotation-huang
+    section: brief
+    kind: news
+    headline: "Dow climbs for a seventh straight day as money rotates out of tech; Nvidia slips about 3% while Huang testifies to Congress on export controls"
+    dek: "The S&P 500 was flat and the Nasdaq fell about 0.4%. Healthcare led, and Treasury yields rose with oil."
+    summary: >-
+      The Dow rose 0.63% to 51,257.32, its seventh consecutive gain, while the S&P 500 slipped 0.04% to 7,401.26 and the
+      Nasdaq fell to 24,689.01. Investors moved from tech into healthcare and other value sectors. One market brief says
+      Nvidia slid about 3% during Jensen Huang's congressional testimony on tighter export controls. Treasury yields rose
+      as oil climbed again. ISM services and Freddie Mac's weekly mortgage survey come today, and the jobs report Friday.
+    why: "Export rules shape Nvidia's China revenue, and the whole AI chip group trades on Nvidia."
+    me: "Your AMD and AVGO positions are exposed to export-control headlines. GE and IBM sit on the Dow side of the rotation."
+    inference: "Our read: a rotation into value while the Dow hits a seven-day streak suggests investors are hedging AI risk, not abandoning stocks."
+    event_date: 2026-12-02
+    sources:
+      - {name: "KRMG (AP) — How major US stock indexes fared, 2 Dec 2026", url: "https://krmg.com/2026/12/02/how-major-us-stock-indexes-fared-wednesday-12-2-2026/", published: "2026-12-02"}
+      - {name: "Atlas Stocks — US after-close brief, 2 Dec 2026", url: "https://www.atlas-stocks.com/calendar/market/us/after-close/2026-12-02", published: "2026-12-02"}
+    scores: {personal: 8, impact: 7, magnitude: 6, timeliness: 10, actionability: 3}
+    tickers: [AMD, AVGO, GE, IBM]
+    qr: true
+
+world_in_brief:
+  - {text: "Rates: Treasury yields rose on Wednesday as oil prices climbed again.", src: "https://www.atlas-stocks.com/calendar/market/us/after-close/2026-12-02", published: "2026-12-02"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Export-control headlines."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Export-control headlines."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Dow +0.63%, 7th straight gain."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Yields up."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Tech lagged Wednesday."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "Dow +0.63%."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Tech lagged Wednesday."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Tech lagged Wednesday."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Withdrew 2026 guidance on 16 Nov."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 flat Wednesday."}
+  exposure_note: "Observation, not advice: on rotation days like this one, your few value names (GE, IBM) behave differently from your tech holdings."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "Freddie Mac publishes today. The last confirmed rate is 7.28% (19 Nov), and rising Treasury yields point to upward pressure."
+  sources:
+    - {name: "Freddie Mac — 7.28%", url: "https://www.globenewswire.com/news-release/2026/11/19/3406994/0/en/mortgage-rates-average-7-28.html", published: "2026-11-19"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "The Dow rose for a seventh straight day as money rotated out of tech."
+    - "Nvidia slipped during Huang's export-control testimony."
+    - "ISM services and mortgage rates come today, and jobs on Friday."
+  two_opportunities:
+    - title: "Rate check today"
+      detail: "Freddie Mac publishes around noon. Compare it with 7.28%."
+    - title: "Jobs-report prep"
+      detail: "Payrolls are expected at 80,000–90,000 on Friday."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address your tech concentration directly. No trade suggested."
+  upcoming:
+    - {date: "Thu 3 Dec",  event: "ISM services · Freddie Mac rates"}
+    - {date: "Fri 4 Dec",  event: "November jobs report"}
+    - {date: "Wed 9 Dec",  event: "Fed decision"}
+    - {date: "18 Dec",     event: "Steyr Motors tender offer closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
