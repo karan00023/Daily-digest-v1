@@ -1,0 +1,120 @@
+# The Kapoor Daily — Friday, 4 December 2026 (Edition No. 38).
+# Researched 2026-12-04 ~06:06–06:15 EST via web search.
+
+edition:
+  date: 2026-12-04
+  number: 38
+  researched_at: "2026-12-04T06:15:00-05:00"
+  research_window: "Primarily 3–4 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Correction: editions from 26 Nov to 3 Dec said the Thanksgiving-week Freddie Mac survey couldn't be found and showed 7.28%. Freddie Mac's data shows 7.21% for 25 Nov. We couldn't find this week's (3 Dec) reading yet."
+    - "Payroll consensus is cited as 80,000–90,000 in last weekend's previews. We didn't find a fresher figure."
+    - "One recap puts the S&P 500 at 7,411.87. We use AP's 7,405.98."
+
+lead: jobs-day
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,405.98",  change: "+0.06%", as_of: "Thu 3 Dec close", src: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"}
+  - {label: "Nasdaq",    value: "24,773.02", change: "+0.34%", as_of: "Thu 3 Dec close", src: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"}
+  - {label: "Dow",       value: "51,156.87", change: "−0.20%", as_of: "Thu 3 Dec close", src: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"}
+  - {label: "Payrolls est.", value: "80–90K", change: "8:30 a.m. today", as_of: "consensus, November", src: "https://aroundprague.cz/en/news/us/stocks-after-the-big-rebound-jobs-report-fed-meeting-and-nvidia-hearing-ahead"}
+  - {label: "30-yr mortgage", value: "7.21%", change: "−7 bp w/w", as_of: "Freddie Mac, 25 Nov", src: "https://www.freddiemac.com/pmms"}
+
+graphics: {}
+
+stories:
+  - id: jobs-day
+    section: brief
+    kind: news
+    headline: "November jobs report lands at 8:30 a.m., the last big data point before next week's Fed decision; the Dow's seven-day streak ends as cybersecurity stocks jump"
+    dek: "Payrolls are expected around 80,000–90,000. A strong number could push the Fed toward more hikes in 2027."
+    summary: >-
+      Thursday was mixed. The Nasdaq rose 0.34% on a cybersecurity rally after a federal encryption warning; the S&P 500
+      edged up 0.06% after falling as much as 0.8%, and the Dow slipped 0.20%, ending a seven-session winning streak.
+      Nvidia edged lower as Congress questioned it about AI chip exports to China. Axios notes that the Fed is widely
+      expected to raise rates next week and that a strong jobs report could reinforce the inclination to keep tightening
+      in 2027.
+    why: "With a December hike priced in, today's report mostly shapes the 2027 rate path."
+    me: "A hot number would weigh on your tech holdings and mortgage rates; a soft one would help both."
+    inference: "Our read: the unemployment rate and wage growth may matter more to the Fed than the headline payroll count."
+    event_date: 2026-12-04
+    sources:
+      - {name: "Yahoo Finance (AP) — How major US stock indexes fared, 3 Dec 2026", url: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html", published: "2026-12-03"}
+      - {name: "Motley Fool — Cybersecurity stocks soar as Nvidia faces Congress and the Dow slips", url: "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/", published: "2026-12-03"}
+      - {name: "Axios — November jobs and economic data preview", url: "https://www.axios.com/2026/11/30/november-jobs-economic-data-preview", published: "2026-11-30"}
+    scores: {personal: 9, impact: 8, magnitude: 7, timeliness: 10, actionability: 4}
+    tickers: [AMD, AVGO, VTI]
+    qr: true
+
+  - id: mortgage-721
+    section: realestate
+    kind: news
+    headline: "Correction: the Thanksgiving-week mortgage survey showed 7.21%, down from 7.28%"
+    dek: "The 15-year averaged 6.54%. This week's reading wasn't found at press time."
+    summary: >-
+      Freddie Mac's survey dated 25 November put the 30-year fixed at 7.21% and the 15-year at 6.54%, down from 7.28%
+      and 6.66% the week before. Earlier editions said the survey couldn't be found and kept showing 7.28%.
+    why: "Rates eased slightly before the hot core PCE reading."
+    me: "For your land search, rates are back near the seven-week low reached in mid-November."
+    event_date: 2026-11-25
+    context: true
+    sources:
+      - {name: "Freddie Mac — Primary Mortgage Market Survey", url: "https://www.freddiemac.com/pmms", published: "2026-11-25"}
+    scores: {personal: 8, impact: 5, magnitude: 4, timeliness: 6, actionability: 5}
+
+world_in_brief:
+  - {text: "Markets: cybersecurity stocks rallied on Thursday after a federal encryption warning.", src: "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/", published: "2026-12-03"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "China export scrutiny."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Jobs today."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Dow −0.20% Thursday."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Jobs today."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Nasdaq +0.34%."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "Dow −0.20%."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq +0.34%."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Withdrew 2026 guidance on 16 Nov."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 +0.06% Thursday."}
+  exposure_note: "Observation, not advice: the jobs report is the last major data before the Fed, and every one of your holdings is sensitive to the rate outlook."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The last confirmed 30-year rate is 7.21% (25 Nov). This week's survey wasn't found at press time."
+  sources:
+    - {name: "Freddie Mac — PMMS", url: "https://www.freddiemac.com/pmms", published: "2026-11-25"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "The jobs report lands at 8:30 a.m., the last data before the Fed."
+    - "The Dow's seven-day streak ended, while cybersecurity stocks jumped."
+    - "Correction: Thanksgiving-week mortgage rates were 7.21%, not 7.28%."
+  two_opportunities:
+    - title: "Land-loan quote"
+      detail: "Rates were 7.21% at the last confirmed reading. Check this week's figure on Freddie Mac's site."
+    - title: "Weekend review"
+      detail: "Review how your holdings reacted to the jobs report after the close."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address the Fed outlook for your holdings. No trade suggested."
+  upcoming:
+    - {date: "Fri 4 Dec",  event: "November jobs report, 8:30 a.m."}
+    - {date: "Wed 9 Dec",  event: "Fed decision"}
+    - {date: "18 Dec",     event: "Steyr Motors tender offer closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
