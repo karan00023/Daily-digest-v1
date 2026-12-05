@@ -1,0 +1,107 @@
+# The Kapoor Daily — Saturday, 5 December 2026 (Edition No. 39). Weekend edition.
+# Researched 2026-12-05 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-05
+  number: 39
+  researched_at: "2026-12-05T06:15:00-05:00"
+  research_window: "Primarily 4–5 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic, which competes with OpenAI.
+    Coverage of OpenAI below is reporting only.
+  data_notes:
+    - "One roundup repeats Thursday's closes as Friday's. We use the figures CNBC and most others report."
+    - "Nvidia's −7.81% comes from one closing recap. The semiconductor index's −6.4% is reported by a second source."
+    - "Reports differ on October payrolls (revised to 144,000 or originally 165,000), so no revision figure for October is printed."
+
+lead: jobs-chips
+
+market_snapshot:
+  - {label: "Payrolls",  value: "−6,000",    change: "vs ≈+80K est.", as_of: "BLS, November", src: "https://www.bls.gov/news.release/archives/empsit_12042026.htm"}
+  - {label: "Unemployment", value: "4.0%",   change: "from 4.1%", as_of: "BLS, November", src: "https://www.bls.gov/news.release/archives/empsit_12042026.htm"}
+  - {label: "S&P 500",   value: "7,297.07",  change: "−1.47%", as_of: "Fri 4 Dec close", src: "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"}
+  - {label: "Nasdaq",    value: "24,186.78", change: "−2.37%", as_of: "Fri 4 Dec close", src: "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"}
+  - {label: "30-yr mortgage", value: "7.21%", change: "latest found", as_of: "Freddie Mac, 25 Nov", src: "https://www.freddiemac.com/pmms"}
+
+graphics: {}
+
+stories:
+  - id: jobs-chips
+    section: brief
+    kind: news
+    headline: "Payrolls unexpectedly fall by 6,000 in November and chip stocks plunge; the Nasdaq drops 2.4% after a report that OpenAI's revenue is running below plan"
+    dek: "Unemployment dipped to 4.0% as people left the labour force. The semiconductor index fell 6.4%."
+    summary: >-
+      The BLS said the economy lost 6,000 jobs in November against forecasts of about 80,000, and September and October
+      were revised down by a combined 78,000. Unemployment fell to 4.0% because the labour force shrank by 178,000;
+      participation slipped to 61.8%. Wages rose 0.2% on the month and 3.0% on the year. Separately, the Wall Street
+      Journal reported that OpenAI's annualised revenue is running almost 20% below its internal outlook for the quarter,
+      which hit chip and AI-infrastructure stocks: the S&P 500 fell 1.47% and the semiconductor index 6.4%.
+    why: "A weak jobs report and slower wage growth raise the question of whether the Fed still hikes on Wednesday."
+    me: "Your AMD and AVGO positions sit in the chip group that fell hardest. A softer Fed would help mortgage rates for your land search."
+    inference: "Disclosure: written by an Anthropic model, an OpenAI competitor. Our read: one company's revenue shortfall moving the whole chip sector shows how concentrated AI expectations are."
+    event_date: 2026-12-04
+    sources:
+      - {name: "BLS — Employment Situation, November 2026", url: "https://www.bls.gov/news.release/archives/empsit_12042026.htm", published: "2026-12-04"}
+      - {name: "Babypips — Payrolls fall 6,000, missing forecasts", url: "https://www.babypips.com/news/headline-us-jobs-report-november-2026-payrolls-fall-6000-fed", published: "2026-12-04"}
+      - {name: "CNBC — Stock market news for 4 Dec 2026", url: "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html", published: "2026-12-04"}
+      - {name: "Portfolio Terminal — Stock market close, 4 Dec 2026", url: "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026", published: "2026-12-04"}
+    scores: {personal: 10, impact: 9, magnitude: 8, timeliness: 10, actionability: 4}
+    tickers: [AMD, AVGO, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Week: the S&P 500 and Dow ended roughly flat, and the Russell 2000 posted the strongest weekly return.", src: "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026", published: "2026-12-04"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Chip index −6.4% Friday."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Chip index −6.4% Friday."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Dow −0.77% Friday."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Weak jobs; Fed Wednesday."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Nasdaq −2.37% Friday."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "Dow −0.77% Friday."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "OpenAI partner; Nasdaq −2.37%."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "AI infrastructure fell Friday."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Withdrew 2026 guidance on 16 Nov."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 −1.47% Friday."}
+  exposure_note: "Observation, not advice: Friday hit the AI-infrastructure group (AMD, AVGO, ORCL, MSFT) together. That correlation is the main risk in your holdings."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing this week."
+  market_reality: "Weekly review: the last confirmed rate is 7.21% (25 Nov). A weak jobs report could pull long rates down if the Fed turns less hawkish."
+  sources:
+    - {name: "Freddie Mac — PMMS", url: "https://www.freddiemac.com/pmms", published: "2026-11-25"}
+
+research:
+  preface: "No new ideas this weekend. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Payrolls fell by 6,000 in November, against forecasts of about 80,000."
+    - "Chip stocks plunged after a report that OpenAI's revenue is running below plan."
+    - "The Fed decides Wednesday, and a hike is now less certain."
+  two_opportunities:
+    - title: "Rate watch"
+      detail: "If the Fed turns softer, mortgage rates could ease. Watch the 10 Dec survey."
+    - title: "Weekend review"
+      detail: "Check how much of your portfolio moved with the chip index on Friday."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address your AI concentration directly. No trade suggested."
+  upcoming:
+    - {date: "Sun 6 Dec",  event: "Week Ahead"}
+    - {date: "Wed 9 Dec",  event: "Fed decision"}
+    - {date: "Thu 10 Dec", event: "Freddie Mac mortgage rates"}
+    - {date: "18 Dec",     event: "Steyr Motors tender offer closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
