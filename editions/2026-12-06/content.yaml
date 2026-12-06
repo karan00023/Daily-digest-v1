@@ -1,0 +1,103 @@
+# The Kapoor Daily — Sunday, 6 December 2026 (Edition No. 40). Sunday edition with the Week Ahead.
+# Researched 2026-12-06 ~06:06–06:15 EST via web search.
+
+edition:
+  date: 2026-12-06
+  number: 40
+  researched_at: "2026-12-06T06:15:00-05:00"
+  research_window: "Primarily 4–6 Dec 2026, plus scheduled events for 7–11 Dec."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "The roughly 89% odds of a quarter-point hike come from one weekend brief. We found no CME FedWatch reading after Friday's jobs report."
+    - "We couldn't confirm a 2026 consensus for November CPI, so no forecast is printed."
+    - "One brief lists Oracle as reporting this week, but we couldn't confirm the date, so it's left out."
+
+lead: week-ahead-fed
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,297.07",  change: "−1.47% Fri", as_of: "Fri 4 Dec close", src: "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"}
+  - {label: "Hike odds", value: "≈89%",      change: "25 bp, Wed", as_of: "one weekend brief", src: "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"}
+  - {label: "AVGO rev. guide", value: "≈$34.8B", change: "+93% y/y", as_of: "company guidance, FQ4", src: "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings"}
+  - {label: "30-yr mortgage", value: "7.21%", change: "latest found", as_of: "Freddie Mac, 25 Nov", src: "https://www.freddiemac.com/pmms"}
+
+graphics: {}
+
+stories:
+  - id: week-ahead-fed
+    section: brief
+    kind: analysis
+    headline: "The Week Ahead: the Fed's final decision of 2026 on Wednesday, Broadcom's results that evening, and November CPI on Thursday"
+    dek: "A quarter-point hike is widely expected despite Friday's weak jobs report. Broadcom has guided to about $34.8B in revenue."
+    summary: >-
+      The Fed announces at 2 p.m. ET Wednesday, followed by Chair Kevin Warsh's press conference at 2:30. One brief puts
+      the odds of a quarter-point hike near 89%, and the new projections may matter more than the decision. Broadcom
+      reports after Wednesday's close; analysts expect EPS of about $3.82 on revenue near $34.9 billion, and the company
+      guided to about $34.8 billion, up 93% year on year. Adobe and Costco also report. November CPI follows on Thursday
+      at 8:30 a.m. All this comes after Friday's AI selloff over OpenAI's reported revenue shortfall.
+    why: "Broadcom is the week's biggest test of whether AI-infrastructure demand is holding after Friday's selloff."
+    me: "Broadcom (AVGO) is one of your holdings, and Wednesday combines its results with the Fed decision. AMD will trade on the read-across."
+    inference: "Our read: weak jobs data and a near-certain hike put the focus on Warsh's guidance for 2027."
+    event_date: 2026-12-06
+    sources:
+      - {name: "Regards of Wall Street — Week ahead (7–11 Dec): Fed Wednesday, CPI Thursday, Broadcom, Adobe, Costco", url: "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026", published: "2026-12-05"}
+      - {name: "CMC Markets — The week ahead: Fed meeting, US CPI, Broadcom earnings", url: "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings", published: "2026-12-04"}
+      - {name: "Seoul Economic Daily — Fed's final FOMC and Broadcom earnings set up market test", url: "https://en.sedaily.com/economy/2026/12/06/feds-final-fomc-of-year-and-broadcom-earnings-set-up-market", published: "2026-12-06"}
+    scores: {personal: 10, impact: 8, magnitude: 7, timeliness: 10, actionability: 5}
+    tickers: [AVGO, AMD, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Last week: the S&P 500 ended roughly flat after Friday's AI-led selloff erased its gains.", src: "https://pro.thestreet.com/market-commentary/openais-revenue-stall-sinks-the-ai-trade-wiping-out-the-sp-500s-weekly-gain", published: "2026-12-04"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Broadcom read-across Wed."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Reports Wed after close."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash. Yield rises if the Fed hikes."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Fed Wed; CPI Thu."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "AI selloff Friday."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "Weekly re-check Tuesday."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "OpenAI exposure."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "Weekly disclosure Monday, if any."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Results date unconfirmed."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Withdrew 2026 guidance on 16 Nov."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "Weekly re-check Tuesday."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "Fed Wed."}
+  exposure_note: "Observation, not advice: Wednesday stacks the Fed and Broadcom's results on the same day. That's the week's biggest event for your holdings."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing this week."
+  market_reality: "Weekly review: the last confirmed 30-year rate is 7.21% (25 Nov). The next survey is Thursday, 10 December, the day after the Fed."
+  sources:
+    - {name: "Freddie Mac — PMMS", url: "https://www.freddiemac.com/pmms", published: "2026-11-25"}
+
+research:
+  preface: "No new ideas this Sunday. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "The Fed decides Wednesday at 2 p.m., with a quarter-point hike widely expected."
+    - "Broadcom, one of your holdings, reports Wednesday after the close."
+    - "November CPI lands Thursday at 8:30 a.m."
+  two_opportunities:
+    - title: "Broadcom plan"
+      detail: "Before Wednesday, write down which result or guidance would change your view on AVGO."
+    - title: "Rate check Thursday"
+      detail: "Freddie Mac's 10 December survey will show the first reaction to the Fed."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address your AI concentration directly. No trade suggested."
+  upcoming:
+    - {date: "Wed 9 Dec",  event: "Fed decision 2 p.m. · Broadcom, Adobe after close"}
+    - {date: "Thu 10 Dec", event: "November CPI · Freddie Mac rates · Costco (reported)"}
+    - {date: "18 Dec",     event: "Steyr Motors tender offer closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}

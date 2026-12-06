@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-06",
+  "built_at": "2026-12-06T06:06:29.369012-05:00",
+  "warnings": [
+    "portfolio: IDEXQ is flagged ambiguous/distressed but has no verification note today",
+    "portfolio: SPCX is flagged ambiguous/distressed but has no verification note today"
+  ],
+  "editorial_log": [],
+  "outputs": {
+    "web": "archive/2026-12/Kapoor_Daily_2026-12-06.html",
+    "artifact": "archive/2026-12/Kapoor_Daily_2026-12-06.artifact.html",
+    "email": "archive/2026-12/Kapoor_Daily_2026-12-06_email.html"
+  },
+  "print": {
+    "a4": {
+      "file": "archive/2026-12/Kapoor_Daily_2026-12-06_A4.pdf",
+      "pages": 4,
+      "sections": {
+        "front": 1,
+        "realestate": 3,
+        "portfolio": 3,
+        "actions": 4,
+        "sources": 4
+      },
+      "errors": [],
+      "warnings": []
+    },
+    "bound": {
+      "file": "archive/2026-12/Kapoor_Daily_2026-12-06_Bound.pdf",
+      "pages": 5,
+      "sections": {
+        "front": 2,
+        "realestate": 4,
+        "portfolio": 4,
+        "actions": 5,
+        "sources": 5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    "booklet": {
+      "file": "archive/2026-12/Kapoor_Daily_2026-12-06_A5_Booklet.pdf",
+      "a5_pages": 7,
+      "sheet_sides": 4,
+      "errors": [],
+      "warnings": [
+        "booklet: 7 pages (target 8\u201328)"
+      ]
+    }
+  }
+}
