@@ -1,0 +1,100 @@
+# The Kapoor Daily — Monday, 7 December 2026 (Edition No. 41).
+# Researched 2026-12-07 ~06:06–06:15 EST via web search.
+
+edition:
+  date: 2026-12-07
+  number: 41
+  researched_at: "2026-12-07T06:15:00-05:00"
+  research_window: "Primarily 4–7 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Futures snapshots conflict (Nasdaq-100 −0.5% to −0.9%), depending on the time. We print the range."
+    - "Reports of exchanges launching extended overnight trading come from secondary outlets only, so they aren't printed as fact."
+
+lead: fed-week-opens
+
+market_snapshot:
+  - {label: "Nasdaq-100 fut.", value: "−0.5% to −0.9%", change: "—", as_of: "Mon 7 Dec early, futures", src: "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"}
+  - {label: "S&P 500",   value: "7,297.07",  change: "−1.47% Fri", as_of: "Fri 4 Dec close", src: "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"}
+  - {label: "Brent",     value: "$92.70",    change: "+1.1%", as_of: "Mon 7 Dec early, futures", src: "https://www.tickmill.com/blog/daily-market-outlook-december-7-2026"}
+  - {label: "30-yr mortgage", value: "7.21%", change: "latest found", as_of: "Freddie Mac, 25 Nov", src: "https://www.freddiemac.com/pmms"}
+
+graphics: {}
+
+stories:
+  - id: fed-week-opens
+    section: brief
+    kind: news
+    headline: "Futures slip as Fed week begins after Friday's AI selloff and weak jobs report; the decision is Wednesday and CPI Thursday"
+    dek: "Nasdaq-100 futures are down 0.5–0.9% early. Brent crude rose about 1% to $92.70."
+    summary: >-
+      Futures were mixed to lower early Monday. Friday's drivers (doubts about AI monetisation after a report on OpenAI's
+      revenue, Nvidia's regulatory scrutiny and November's 6,000 job loss) still weigh on sentiment. The Fed announces
+      Wednesday at 2 p.m., with a hike widely expected, and Broadcom reports that evening. November CPI follows Thursday.
+    why: "Oil above $90 and a weakening job market pull the Fed in opposite directions, so Warsh's guidance matters more than the hike."
+    me: "Wednesday is the big day for your Broadcom (AVGO) position. Higher oil feeds inflation, which affects mortgage rates for your land search."
+    inference: "Our read: markets may stay cautious until both the Fed and Broadcom are out of the way Wednesday night."
+    event_date: 2026-12-07
+    sources:
+      - {name: "Yahoo Finance — Futures dip ahead of busy week", url: "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html", published: "2026-12-07"}
+      - {name: "Tickmill — Daily market outlook, 7 December 2026", url: "https://www.tickmill.com/blog/daily-market-outlook-december-7-2026", published: "2026-12-07"}
+      - {name: "TipRanks — Markets turn to the Fed's rate decision and CPI", url: "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report", published: "2026-12-07"}
+    scores: {personal: 9, impact: 8, magnitude: 6, timeliness: 10, actionability: 4}
+    tickers: [AVGO, AMD, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Oil: Brent crude futures rose 1.1% to $92.70 a barrel early Monday.", src: "https://www.tickmill.com/blog/daily-market-outlook-december-7-2026", published: "2026-12-07"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Tech futures lower."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Reports Wed after close."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Fed Wed; oil higher."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "AI doubts linger."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "Weekly re-check tomorrow."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "OpenAI exposure."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "Weekly disclosure today, if any."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Results date unconfirmed."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Withdrew 2026 guidance on 16 Nov."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Bitcoin stabilising (Yahoo)."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "Weekly re-check tomorrow."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "Futures lower."}
+  exposure_note: "Observation, not advice: the Fed and Broadcom land on the same day, Wednesday, for your holdings."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The last confirmed 30-year rate is 7.21% (25 Nov). The next survey is Thursday, after the Fed."
+  sources:
+    - {name: "Freddie Mac — PMMS", url: "https://www.freddiemac.com/pmms", published: "2026-11-25"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Futures are slipping as Fed week begins."
+    - "The Fed decides Wednesday at 2 p.m., and Broadcom reports that evening."
+    - "Brent crude is above $92, adding to inflation pressure."
+  two_opportunities:
+    - title: "Broadcom plan"
+      detail: "Write down your thresholds for AVGO before Wednesday."
+    - title: "Rate check Thursday"
+      detail: "Thursday's Freddie Mac survey will show the first reaction to the Fed."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address your AI concentration directly. No trade suggested."
+  upcoming:
+    - {date: "Wed 9 Dec",  event: "Fed decision 2 p.m. · Broadcom, Adobe after close"}
+    - {date: "Thu 10 Dec", event: "November CPI · Freddie Mac rates"}
+    - {date: "18 Dec",     event: "Steyr Motors tender offer closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
