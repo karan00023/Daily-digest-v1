@@ -1,0 +1,104 @@
+# The Kapoor Daily — Tuesday, 8 December 2026 (Edition No. 42).
+# Researched 2026-12-08 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-08
+  number: 42
+  researched_at: "2026-12-08T06:15:00-05:00"
+  research_window: "Primarily 7–8 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic. Today's lead mentions a reported
+    Anthropic warning; it is reporting only, and we couldn't verify the details.
+  data_notes:
+    - "Motley Fool's headline attributes Monday's drop partly to an 'AI slowdown warning' from Anthropic. We couldn't find the underlying statement, so we report only the headline's attribution."
+    - "We found no reliable futures reading for this morning."
+    - "One roundup repeats Friday's closes as Monday's. We use the closing reports."
+
+lead: nasdaq-slides-fed
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,222.54",  change: "−1.02%", as_of: "Mon 7 Dec close", src: "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"}
+  - {label: "Nasdaq",    value: "23,826.04", change: "−1.49%", as_of: "Mon 7 Dec close", src: "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"}
+  - {label: "Dow",       value: "50,420.61", change: "−0.67%", as_of: "Mon 7 Dec close", src: "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"}
+  - {label: "30-yr mortgage", value: "7.21%", change: "latest found", as_of: "Freddie Mac, 25 Nov", src: "https://www.freddiemac.com/pmms"}
+
+graphics: {}
+
+stories:
+  - id: nasdaq-slides-fed
+    section: brief
+    kind: news
+    headline: "Nasdaq falls 1.5% as AI worries deepen on the eve of the Fed's meeting; Nvidia and Tesla lead losses"
+    dek: "The S&P 500 fell 1% to 7,222.54. The Fed's two-day meeting begins today, with a decision Wednesday at 2 p.m."
+    summary: >-
+      All three indexes fell on Monday, and the Russell 2000 dropped most in percentage terms. Several outlets pointed
+      to weakness in Nvidia and Tesla and worries about AI spending; Motley Fool's headline also cites Nvidia's CEO
+      controversy and an AI-slowdown warning from Anthropic, which we couldn't verify independently. The Fed's last
+      meeting of 2026 starts today. A hike is widely expected Wednesday, followed by Broadcom's results that evening
+      and November CPI on Thursday.
+    why: "The AI trade has fallen three of the last four sessions going into a rate hike."
+    me: "Your AMD, AVGO and TSLA positions are in the group under pressure. Broadcom reports tomorrow night."
+    inference: "Disclosure: written by an Anthropic model. Our read: AI stocks are now reacting to headlines about the sector's leaders as much as to the Fed."
+    event_date: 2026-12-07
+    sources:
+      - {name: "CNBC — Stock market news for 7 Dec 2026", url: "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html", published: "2026-12-07"}
+      - {name: "Motley Fool — Nasdaq tumbles as Nvidia CEO controversy and Anthropic AI-slowdown warning rattle Wall Street", url: "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street", published: "2026-12-07"}
+      - {name: "StockMarketWatch — Market digest, 7 December 2026", url: "https://stockmarketwatch.com/digest/2026-12-07", published: "2026-12-07"}
+    scores: {personal: 9, impact: 8, magnitude: 7, timeliness: 10, actionability: 4}
+    tickers: [AMD, AVGO, TSLA, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Small caps: the Russell 2000 posted the largest percentage decline of the major indexes on Monday.", src: "https://stockmarketwatch.com/digest/2026-12-07", published: "2026-12-07"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "AI stocks fell Monday."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Reports Wed after close."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash. Yield rises if the Fed hikes."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Dow −0.67% Monday."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Fed Wed."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Anthropic investor."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "Dow −0.67% Monday."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq −1.49% Monday."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Results date unconfirmed."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Withdrew 2026 guidance on 16 Nov."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "Named among Monday's leading decliners."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 −1.02% Monday."}
+  exposure_note: "Observation, not advice: AI-linked names have driven most of your portfolio's swings this month."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The last confirmed 30-year rate is 7.21% (25 Nov). The next survey is Thursday, after the Fed."
+  sources:
+    - {name: "Freddie Mac — PMMS", url: "https://www.freddiemac.com/pmms", published: "2026-11-25"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "The Nasdaq fell 1.5% on AI worries, led by Nvidia and Tesla."
+    - "The Fed's two-day meeting starts today, with the decision Wednesday at 2 p.m."
+    - "Broadcom reports Wednesday night and CPI comes Thursday."
+  two_opportunities:
+    - title: "Broadcom plan"
+      detail: "Write down your thresholds for AVGO before Wednesday."
+    - title: "Rate check Thursday"
+      detail: "Thursday's Freddie Mac survey will show the first reaction to the Fed."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address your AI concentration directly. No trade suggested."
+  upcoming:
+    - {date: "Wed 9 Dec",  event: "Fed decision 2 p.m. · Broadcom, Adobe after close"}
+    - {date: "Thu 10 Dec", event: "November CPI · Freddie Mac rates"}
+    - {date: "18 Dec",     event: "Steyr Motors tender offer closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
