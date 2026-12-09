@@ -1,0 +1,106 @@
+# The Kapoor Daily — Wednesday, 9 December 2026 (Edition No. 43). Fed day.
+# Researched 2026-12-09 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-09
+  number: 43
+  researched_at: "2026-12-09T06:15:00-05:00"
+  research_window: "Primarily 8–9 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Futures readings vary by source and time (S&P 500 −0.4% to −0.65%, Nasdaq-100 about −1.1%). We print ranges."
+    - "Sources disagree on the Fed's current target range. All agree a hike would take the top of the range to 4.25%."
+    - "Microsoft's +3.99% Tuesday comes from one closing recap. Other reports say it rose 'nearly 4%'."
+    - "A report that the 10-year Treasury yield topped 5% couldn't be confirmed, so it isn't printed."
+
+lead: fed-day
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,257.08",  change: "+0.48%", as_of: "Tue 8 Dec close", src: "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026"}
+  - {label: "Nasdaq",    value: "24,026.10", change: "+0.84%", as_of: "Tue 8 Dec close", src: "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026"}
+  - {label: "Dow",       value: "50,738.80", change: "+0.63%", as_of: "Tue 8 Dec close", src: "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026"}
+  - {label: "Hike odds", value: "≈95%",      change: "25 bp, 2 p.m.", as_of: "fed funds futures (Admiral Markets)", src: "https://admiralmarkets.com/education/articles/fundamental-analysys/warsh-press-conference-preview-december-9-2026"}
+  - {label: "30-yr mortgage", value: "7.21%", change: "latest found", as_of: "Freddie Mac, 25 Nov", src: "https://www.freddiemac.com/pmms"}
+
+graphics: {}
+
+stories:
+  - id: fed-day
+    section: brief
+    kind: news
+    headline: "Fed day: a quarter-point hike is about 95% priced for 2 p.m., and futures slip as investors wait for Warsh's tone; Broadcom reports tonight"
+    dek: "Stocks rebounded on Tuesday, with the Nasdaq up 0.84% and Microsoft up nearly 4%. Nvidia fell for a fifth session."
+    summary: >-
+      Fed funds futures price a quarter-point hike at about 95%, lifting the top of the target range to 4.25%. Analysts
+      say Chair Kevin Warsh's press conference at 2:30 p.m. matters more than the decision. Futures were lower early,
+      with Nasdaq-100 futures down about 1%. On Tuesday, software and cybersecurity stocks led a rebound after two days
+      of AI-driven losses; the S&P 500 closed at 7,257.08, about 7% below its October record. Broadcom reports after
+      the close, and November CPI comes Thursday.
+    why: "The hike is priced in, so the guidance on 2027 and Broadcom's AI outlook will set the tone for year-end."
+    me: "Microsoft (MSFT), one of your holdings, led Tuesday's rebound. Broadcom (AVGO) reports tonight."
+    inference: "Our read: with the hike priced, a hawkish Warsh is the bigger risk for your growth holdings than the decision itself."
+    event_date: 2026-12-09
+    sources:
+      - {name: "CNBC — Stock futures slip as traders await Fed decision", url: "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html", published: "2026-12-09"}
+      - {name: "Admiral Markets — Fed decision 9 Dec 2026: Warsh press conference preview", url: "https://admiralmarkets.com/education/articles/fundamental-analysys/warsh-press-conference-preview-december-9-2026", published: "2026-12-08"}
+      - {name: "Portfolio Terminal — Stock market close, 8 Dec 2026", url: "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026", published: "2026-12-08"}
+      - {name: "Yahoo Finance — Futures slump ahead of Fed decision", url: "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html", published: "2026-12-09"}
+    scores: {personal: 10, impact: 9, magnitude: 7, timeliness: 10, actionability: 5}
+    tickers: [AVGO, MSFT, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Dollar: the US dollar is near a 21-month high ahead of the Fed (Reuters via Free Malaysia Today).", src: "https://www.freemalaysiatoday.com/category/business/2026/12/09/global-stocks-steady-ahead-of-fed-ai-jitters-persist", published: "2026-12-09"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Nvidia fell a fifth session."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Reports tonight after close."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash. Yield rises with a hike."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Dow +0.63% Tuesday."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Fed 2 p.m."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Nasdaq +0.84% Tuesday."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "Dow +0.63% Tuesday."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "≈+4% Tuesday."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Results date unconfirmed."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Withdrew 2026 guidance on 16 Nov."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "Slide deepened Tuesday (one report)."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "Futures lower ahead of Fed."}
+  exposure_note: "Observation, not advice: today combines the Fed decision and Broadcom's results, the two biggest events this month for your holdings."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The last confirmed 30-year rate is 7.21% (25 Nov). Tomorrow's survey will be the first after the Fed."
+  sources:
+    - {name: "Freddie Mac — PMMS", url: "https://www.freddiemac.com/pmms", published: "2026-11-25"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "The Fed decides at 2 p.m., with a quarter-point hike about 95% priced."
+    - "Warsh's press conference at 2:30 p.m. may move markets more than the hike."
+    - "Broadcom reports after the close, and CPI comes tomorrow."
+  two_opportunities:
+    - title: "Broadcom thresholds"
+      detail: "Compare tonight's results with the thresholds you wrote down, if you did."
+    - title: "Rate check tomorrow"
+      detail: "Freddie Mac's survey will be the first after the Fed."
+  one_action: "Read the Fed statement and Warsh's comments on 2027 this afternoon. No trade suggested."
+  upcoming:
+    - {date: "Wed 9 Dec",  event: "Fed decision 2 p.m. · Warsh 2:30 p.m. · Broadcom, Adobe after close"}
+    - {date: "Thu 10 Dec", event: "November CPI · Freddie Mac rates"}
+    - {date: "18 Dec",     event: "Steyr Motors tender offer closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
