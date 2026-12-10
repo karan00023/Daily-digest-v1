@@ -1,0 +1,135 @@
+# The Kapoor Daily — Thursday, 10 December 2026 (Edition No. 44).
+# Researched 2026-12-10 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-10
+  number: 44
+  researched_at: "2026-12-10T06:15:00-05:00"
+  research_window: "Primarily 9–10 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Broadcom's after-hours gain is reported from about 0.4% to 4.3% depending on the time; one outlet says it later pared most of it. We don't print a figure."
+    - "Exact index closes for Wednesday weren't consistent across early reports. We describe them as roughly flat."
+    - "A claim about political pressure on the Fed reported by one outlet is not printed."
+
+lead: fed-hikes
+
+market_snapshot:
+  - {label: "Fed funds", value: "4.00–4.25%", change: "+25 bp", as_of: "FOMC, 9 Dec", src: "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"}
+  - {label: "10-yr Treasury", value: "≈4.96%", change: "fell", as_of: "Wed 9 Dec close", src: "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"}
+  - {label: "AVGO",      value: "$316.37",   change: "+1.39%", as_of: "Wed 9 Dec close", src: "https://in.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5749875"}
+  - {label: "AVGO rev.", value: "$35.44B",   change: "vs $34.88B est.", as_of: "fiscal Q4, reported 9 Dec", src: "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"}
+  - {label: "30-yr mortgage", value: "7.21%", change: "new survey today", as_of: "Freddie Mac, 25 Nov", src: "https://www.freddiemac.com/pmms"}
+
+graphics: {}
+
+stories:
+  - id: fed-hikes
+    section: brief
+    kind: news
+    headline: "Fed raises rates a quarter point to 4.00–4.25% and signals at least two more hikes in 2027; stocks recover to close roughly flat"
+    dek: "The vote was unanimous. Warsh gave little guidance on the path, saying he'd keep his view 'a little closer to the vest'."
+    summary: >-
+      The FOMC lifted its benchmark rate for the second time this year, citing elevated inflation driven by energy
+      prices. The dot plot shows at least two more increases in 2027, with cuts projected for 2028 and 2029. Warsh said
+      the committee "will deliver price stability" and that he is "not terribly focused" on the stock market. Indexes
+      fell up to about 1% after the projections, then recovered to close roughly flat; the 10-year yield eased to about
+      4.96%. November CPI is due at 8:30 a.m. today.
+    why: "More hikes in 2027 mean borrowing costs stay high for longer, for mortgages and for growth-stock valuations."
+    me: "Higher-for-longer rates matter for your land-loan plans and your tech holdings. FDRXX's yield should rise with the hike."
+    inference: "Our read: the market had priced the hike; the 2027 dots were the hawkish surprise, but the quick recovery suggests investors expected something similar."
+    event_date: 2026-12-09
+    sources:
+      - {name: "Yahoo Finance — Fed signals more rate hikes in 2027; S&P and Nasdaq eke out gains", url: "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html", published: "2026-12-09"}
+      - {name: "Kiplinger — December Fed meeting: updates and commentary", url: "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary", published: "2026-12-09"}
+      - {name: "Bloomberg — Fed rate decision and Warsh press conference live", url: "https://www.bloomberg.com/news/live-blog/2026-12-09/fed-rate-decision-and-warsh-press-conference-live-updates", published: "2026-12-09"}
+    scores: {personal: 10, impact: 9, magnitude: 8, timeliness: 10, actionability: 4}
+    tickers: [FDRXX, VTI]
+    qr: true
+
+  - id: broadcom-beat
+    section: brief
+    kind: news
+    headline: "Broadcom beats with $35.4B in revenue as AI chip sales jump 245%, guides to $38.7B, and lifts its 2027 AI target to $125B"
+    dek: "EPS was $3.91 against $3.81 expected. The dividend rises 11% to $0.72, with a new $20B buyback."
+    summary: >-
+      Fiscal Q4 revenue rose 97% to $35.44 billion, and AI semiconductor revenue reached $22.3 billion. Broadcom guided
+      first-quarter revenue to about $38.7 billion against $37.2 billion expected, including about $26 billion from AI
+      chips. CEO Hock Tan raised fiscal 2027 AI revenue guidance to $125 billion from $115 billion. Shares closed at
+      $316.37 before the report and rose after hours, though reports differ on how much.
+    why: "After a month of doubts about AI demand, this is the strongest data point yet that infrastructure spending is holding."
+    me: "Broadcom is one of your holdings. AMD trades on the read-across."
+    inference: "Our read: strong guidance answers the demand question for now; whether the stock holds its gains depends on today's CPI as much as on the results."
+    event_date: 2026-12-09
+    sources:
+      - {name: "CNBC — Broadcom beats and issues strong guidance as AI chip sales soar 245%", url: "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html", published: "2026-12-09"}
+      - {name: "Investing.com — Earnings call transcript: Broadcom tops Q4 2026 forecasts", url: "https://in.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5749875", published: "2026-12-09"}
+    scores: {personal: 10, impact: 8, magnitude: 8, timeliness: 10, actionability: 4}
+    tickers: [AVGO, AMD]
+
+world_in_brief:
+  - {text: "Data: November CPI is released at 8:30 a.m. today, the day after the Fed's hike.", src: "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary", published: "2026-12-09"}
+
+portfolio:
+  verification: []
+  developments:
+    - ticker: AVGO
+      headline: "Broadcom raises its dividend 11% to $0.72 a share and authorises up to $20 billion in buybacks through 2027"
+      what: >-
+        Alongside the results, the board raised the quarterly dividend to $0.72 and approved a buyback of up to
+        $20 billion through the end of 2027.
+      signal: bullish
+      horizon: medium-term
+      materiality: medium
+      consider: "Dividend and buyback changes are relevant to income and total-return planning. No trade suggested."
+      labels: {fact: "dividend and buyback terms", inference: "relevance to planning"}
+      sources:
+        - {name: "CNBC — Broadcom Q4 2026 earnings", url: "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html", published: "2026-12-09"}
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Broadcom read-across."}
+    - {ticker: AVGO,  last: "$316.37", as_of: "9 Dec close", note: "Beat and raised. See stories."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Yield should rise with the hike."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "CPI today."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Results date unconfirmed."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Withdrew 2026 guidance on 16 Nov."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "Roughly flat after the Fed."}
+  exposure_note: "Observation, not advice: Broadcom's beat and the Fed's 2027 path pull your holdings in different directions: stronger AI demand versus higher rates for longer."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "Freddie Mac publishes today, the first survey after the hike. The 10-year eased to about 4.96%, which may cap any rise in mortgage rates."
+  sources:
+    - {name: "Freddie Mac — PMMS", url: "https://www.freddiemac.com/pmms", published: "2026-11-25"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "The Fed hiked to 4.00–4.25% and signals at least two more hikes in 2027."
+    - "Broadcom beat, guided to $38.7B and raised its 2027 AI target to $125B."
+    - "November CPI is out at 8:30 a.m."
+  two_opportunities:
+    - title: "Rate check today"
+      detail: "Freddie Mac publishes the first post-hike survey today."
+    - title: "Broadcom review"
+      detail: "Compare the results with the thresholds you wrote down."
+  one_action: "Read the CPI release this morning and note whether core inflation is still rising. No trade suggested."
+  upcoming:
+    - {date: "Thu 10 Dec", event: "November CPI · Freddie Mac rates"}
+    - {date: "18 Dec",     event: "Steyr Motors tender offer closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
