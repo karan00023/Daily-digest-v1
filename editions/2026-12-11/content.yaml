@@ -1,0 +1,104 @@
+# The Kapoor Daily — Friday, 11 December 2026 (Edition No. 45).
+# Researched 2026-12-11 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-11
+  number: 45
+  researched_at: "2026-12-11T06:15:00-05:00"
+  research_window: "Primarily 10–11 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Core CPI's annual rise is partly a base effect from the shutdown-distorted November 2025 data, per the BLS-based summaries."
+    - "We couldn't find the 10 December Freddie Mac survey. The 3 December survey (7.21%) is the latest confirmed."
+    - "'Fresh cracks in AI financing' is one outlet's characterisation. We don't print specifics we couldn't verify."
+
+lead: selloff-cpi
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,046.57",  change: "−2.91%", as_of: "Thu 10 Dec close", src: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"}
+  - {label: "Dow",       value: "49,148.59", change: "−3.1% (−1,587)", as_of: "Thu 10 Dec close", src: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"}
+  - {label: "Nasdaq",    value: "23,334.34", change: "−3.0%", as_of: "Thu 10 Dec close", src: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"}
+  - {label: "CPI y/y",   value: "3.7%",      change: "core 2.9%", as_of: "BLS, November", src: "https://www.stocktitan.net/articles/november-2026-cpi-inflation-report"}
+  - {label: "30-yr mortgage", value: "7.21%", change: "unch.", as_of: "Freddie Mac, 3 Dec", src: "https://www.morningstar.com/news/globe-newswire/9889565/mortgage-rates-hold-steady-at-721"}
+
+graphics: {}
+
+stories:
+  - id: selloff-cpi
+    section: brief
+    kind: news
+    headline: "Stocks plunge about 3% — the Dow drops 1,587 points — as steady inflation meets a Fed signalling more hikes; the S&P 500 is now about 10% off its high"
+    dek: "Nearly 95% of S&P 500 stocks fell. November CPI held at 3.7%, and core rose to 2.9% year on year."
+    summary: >-
+      The S&P 500 fell 2.91% to 7,046.57, the Dow 3.1% to 49,148.59 and the Nasdaq 3% to 23,334.34. AP tied the drop to
+      inflation concerns and the prospect of more Fed hikes, a day after the Fed raised rates and projected at least two
+      more increases in 2027. November CPI held at 3.7% as gasoline fell 8.6%; headline prices dipped 0.1% on the month.
+      Core rose 0.2% on the month, matching forecasts and slowing from three straight 0.3% gains, but the annual core rate
+      rose to 2.9%, partly because of a low base. The S&P is down 3.4% this week and 9.9% below its 6 October record.
+    why: "A drop this broad, the day after a hike, shows how sensitive the market is to a longer tightening cycle."
+    me: "Every holding you have is exposed to a broad selloff like this. Broadcom's post-earnings gains look unlikely to have held through the session."
+    inference: "Our read: monthly core inflation is actually cooling. The selloff reflects the Fed's 2027 path more than this CPI print."
+    event_date: 2026-12-10
+    sources:
+      - {name: "Yahoo Finance (AP) — How major US stock indexes fared, 10 Dec 2026", url: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html", published: "2026-12-10"}
+      - {name: "StockTitan — CPI shows monthly core slowing as yearly rate rises to 2.9%", url: "https://www.stocktitan.net/articles/november-2026-cpi-inflation-report", published: "2026-12-10"}
+      - {name: "Yahoo Finance — November CPI: inflation sticks at 3.7%", url: "https://finance.yahoo.com/economy/articles/november-cpi-inflation-sticks-3-164318033.html", published: "2026-12-10"}
+      - {name: "Portfolio Terminal — Stock market close, 10 Dec 2026", url: "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026", published: "2026-12-10"}
+    scores: {personal: 10, impact: 9, magnitude: 9, timeliness: 10, actionability: 4}
+    tickers: [VTI, AVGO, AMD]
+    qr: true
+
+world_in_brief:
+  - {text: "Mortgages: Freddie Mac's 3 December survey held at 7.21%, with the 15-year at 6.50%.", src: "https://www.morningstar.com/news/globe-newswire/9889565/mortgage-rates-hold-steady-at-721", published: "2026-12-03"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Broad selloff Thursday."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Post-earnings session ended in a broad selloff."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash. Yield rising with the hike."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Dow −3.1%."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "No new driver found."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Nasdaq −3%."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "Dow −3.1%."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq −3%."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "AI financing worries cited."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Withdrew 2026 guidance on 16 Nov."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 −2.91%; ≈10% off high."}
+  exposure_note: "Observation, not advice: the S&P 500 is close to correction territory again. Without your risk profile on file, we can't say what that means for your allocation."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The 30-year held at 7.21% on 3 December. We couldn't find the 10 December survey yet."
+  sources:
+    - {name: "Freddie Mac (GlobeNewswire) — Mortgage rates hold steady at 7.21%", url: "https://www.morningstar.com/news/globe-newswire/9889565/mortgage-rates-hold-steady-at-721", published: "2026-12-03"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Stocks fell about 3%, and the Dow lost 1,587 points."
+    - "November CPI held at 3.7%, and monthly core slowed to 0.2%."
+    - "The S&P 500 is about 10% below its October high."
+  two_opportunities:
+    - title: "Rate check"
+      detail: "Look for the 10 Dec Freddie Mac survey. The last reading was 7.21%."
+    - title: "Weekend review"
+      detail: "Check how much of your portfolio moved with the market on Thursday."
+  one_action: "This weekend, write down your risk tolerance and time horizon, so editions can address the drawdown directly. No trade suggested."
+  upcoming:
+    - {date: "Sun 13 Dec", event: "Week Ahead"}
+    - {date: "18 Dec",     event: "Steyr Motors tender offer closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
