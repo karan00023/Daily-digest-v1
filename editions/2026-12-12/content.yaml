@@ -1,0 +1,100 @@
+# The Kapoor Daily — Saturday, 12 December 2026 (Edition No. 46). Weekend edition.
+# Researched 2026-12-12 ~06:06–06:15 EST via web search.
+
+edition:
+  date: 2026-12-12
+  number: 46
+  researched_at: "2026-12-12T06:15:00-05:00"
+  research_window: "Primarily 10–12 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "The AP copies we found label the Nasdaq and Russell weekly and year-to-date figures inconsistently. We print only the S&P 500 and Dow weekly changes."
+    - "We still couldn't find the 10 December Freddie Mac survey. The 3 December reading (7.21%) is the latest confirmed."
+
+lead: steadier-friday
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,066.17",  change: "+0.3% (−3.2% wk)", as_of: "Fri 11 Dec close", src: "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php"}
+  - {label: "Nasdaq",    value: "23,587.96", change: "+1.1%", as_of: "Fri 11 Dec close", src: "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php"}
+  - {label: "Dow",       value: "48,993.88", change: "−0.3% (−3.5% wk)", as_of: "Fri 11 Dec close", src: "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php"}
+  - {label: "Fed funds", value: "4.00–4.25%", change: "+25 bp", as_of: "FOMC, 9 Dec", src: "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"}
+  - {label: "30-yr mortgage", value: "7.21%", change: "unch.", as_of: "Freddie Mac, 3 Dec", src: "https://www.morningstar.com/news/globe-newswire/9889565/mortgage-rates-hold-steady-at-721"}
+
+graphics: {}
+
+stories:
+  - id: steadier-friday
+    section: brief
+    kind: news
+    headline: "Stocks steady after Thursday's rout as oil eases and AI data-center stocks stabilise; the S&P 500 still loses 3.2% on the week"
+    dek: "The Nasdaq rose 1.1% Friday while the Dow slipped 0.3%. The S&P 500 is up 3.2% for 2026."
+    summary: >-
+      The S&P 500 rose 0.3% to 7,066.17 and the Nasdaq 1.1% to 23,587.96, while the Dow fell 0.3% to 48,993.88. AP
+      credited easing oil prices and stability in stocks tied to the AI data-center build-out. The week brought a Fed
+      hike to 4.00–4.25% with at least two more signalled for 2027, a Broadcom beat, steady 3.7% CPI and Thursday's
+      roughly 3% selloff. The S&P 500 ended the week down 3.2% and the Dow 3.5%.
+    why: "Friday's bounce was modest, and the year's gains are now thin as the Fed keeps tightening."
+    me: "Your AI-infrastructure holdings (AVGO, AMD, ORCL, MSFT) steadied Friday. The S&P is now up only about 3% for the year."
+    inference: "Our read: the market is pricing a longer tightening cycle. Volatility in rate-sensitive tech is likely to persist into January."
+    event_date: 2026-12-11
+    sources:
+      - {name: "The Telegraph (AP) — How major US stock indexes fared, 11 Dec 2026", url: "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php", published: "2026-12-11"}
+      - {name: "Yahoo Finance — Fed signals more rate hikes in 2027", url: "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html", published: "2026-12-09"}
+    scores: {personal: 9, impact: 7, magnitude: 6, timeliness: 10, actionability: 3}
+    tickers: [VTI, AVGO, AMD]
+    qr: true
+
+world_in_brief:
+  - {text: "Oil: prices eased on Friday, helping stocks steady (AP).", src: "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php", published: "2026-12-11"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "AI data-center stocks steadied Friday."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Post-earnings week ended in a broad selloff."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash. Yield rising after the hike."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Dow −3.5% on the week."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "No new driver found."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Nasdaq +1.1% Friday."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "Dow −3.5% on the week."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq +1.1% Friday."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "Weekly disclosure Monday, if any."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "AI data-center stocks steadied Friday."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr tender closes 18 Dec."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 −3.2% on the week."}
+  exposure_note: "Observation, not advice: two near-corrections in a month is unusual. Your AI concentration has amplified both."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing this week."
+  market_reality: "Weekly review: the last confirmed 30-year rate is 7.21% (3 Dec). With the Fed hiking, don't count on lower mortgage rates soon."
+  sources:
+    - {name: "Freddie Mac (GlobeNewswire) — 7.21%", url: "https://www.morningstar.com/news/globe-newswire/9889565/mortgage-rates-hold-steady-at-721", published: "2026-12-03"}
+
+research:
+  preface: "No new ideas this weekend. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Stocks steadied Friday after Thursday's rout, and the Nasdaq rose 1.1%."
+    - "The S&P 500 lost 3.2% on the week and is up only about 3% for 2026."
+    - "The Fed is at 4.00–4.25%, with more hikes signalled for 2027."
+  two_opportunities:
+    - title: "Weekend review"
+      detail: "Compare your statement with the S&P 500's −3.2% week."
+    - title: "Red Cat date"
+      detail: "The Steyr Motors tender closes Friday, 18 December."
+  one_action: "This weekend, write down your risk tolerance and time horizon, so editions can address the volatility directly. No trade suggested."
+  upcoming:
+    - {date: "Sun 13 Dec", event: "Week Ahead"}
+    - {date: "Fri 18 Dec", event: "Steyr Motors tender offer closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
