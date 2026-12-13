@@ -1,0 +1,104 @@
+# The Kapoor Daily — Sunday, 13 December 2026 (Edition No. 47). Sunday edition with the Week Ahead.
+# Researched 2026-12-13 ~06:06–06:15 EST via web search.
+
+edition:
+  date: 2026-12-13
+  number: 47
+  researched_at: "2026-12-13T06:15:00-05:00"
+  research_window: "Primarily 11–13 Dec 2026, plus scheduled events for 14–18 Dec."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Sources disagree on whether November retail sales come Wednesday or Thursday. We list Wednesday, as most sources do."
+    - "One blog reports the 10 December Freddie Mac rate at 7.23% (+2 bp). We couldn't confirm it with Freddie Mac, so we keep 7.21% (3 Dec) as the confirmed figure."
+    - "Micron's consensus is from one preview and isn't printed."
+
+lead: week-ahead-oracle
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,066.17",  change: "−3.2% wk", as_of: "Fri 11 Dec close", src: "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php"}
+  - {label: "Fed funds", value: "4.00–4.25%", change: "+25 bp", as_of: "FOMC, 9 Dec", src: "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"}
+  - {label: "30-yr mortgage", value: "7.21%", change: "7.23% reported 10 Dec, unconfirmed", as_of: "Freddie Mac, 3 Dec", src: "https://www.morningstar.com/news/globe-newswire/9889565/mortgage-rates-hold-steady-at-721"}
+
+graphics: {}
+
+stories:
+  - id: week-ahead-oracle
+    section: brief
+    kind: analysis
+    headline: "The Week Ahead: Oracle reports Monday and Micron Thursday, with PPI, retail sales and Friday's triple witching in between"
+    dek: "The S&P 500 and Dow each lost more than 3% last week. The Red Cat–Steyr tender also closes Friday."
+    summary: >-
+      Oracle reports after Monday's close and Micron after Thursday's; previews call Micron the week's clearest test of
+      AI memory demand. November PPI is due Tuesday and retail sales Wednesday (one calendar says Thursday). Fed officials
+      Musalem and Bowman are scheduled to speak after last week's hike to 4.00–4.25%. Friday brings the year's last
+      quarterly options expiration, known as triple witching. After last week's selloff, major indexes are below their
+      52-week averages.
+    why: "Oracle and Micron are two of the biggest AI-infrastructure reports left in 2026, coming after a month of doubts about AI demand."
+    me: "Oracle (ORCL) is one of your holdings and reports Monday. Micron's results will move AMD and AVGO. Red Cat's Steyr tender closes Friday."
+    inference: "Our read: triple witching plus thin pre-holiday liquidity can exaggerate moves on Friday."
+    event_date: 2026-12-13
+    sources:
+      - {name: "CNBC — Stock market next week: outlook for 14–18 Dec 2026", url: "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html", published: "2026-12-11"}
+      - {name: "StockTitan — Micron, Oracle and Nike report in the week of 14 December", url: "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-14-2026", published: "2026-12-12"}
+      - {name: "FXEmpire — The week ahead: Oracle, Micron earnings and retail sales", url: "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899", published: "2026-12-12"}
+    scores: {personal: 10, impact: 7, magnitude: 6, timeliness: 10, actionability: 5}
+    tickers: [ORCL, AMD, AVGO, RCAT]
+    qr: true
+
+world_in_brief:
+  - {text: "Options: Friday 18 December is the final triple-witching expiration of 2026.", src: "https://www.schaeffersresearch.com/content/news/2026/12/10/the-week-ahead-inflation-data-final-triple-witching-of-2026", published: "2026-12-10"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Micron Thu read-across."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Micron Thu read-across."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "PPI Tue."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "Weekly re-check Tuesday."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "Weekly disclosure Monday, if any."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Reports Mon after close."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr tender closes Fri 18 Dec."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "Weekly re-check Tuesday."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 −3.2% last week."}
+  exposure_note: "Observation, not advice: three of your holdings (ORCL, and AMD and AVGO through Micron) face earnings tests this week."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing this week."
+  market_reality: "Weekly review: the last confirmed rate is 7.21% (3 Dec). One unconfirmed report puts 10 December at 7.23%."
+  sources:
+    - {name: "Freddie Mac (GlobeNewswire) — 7.21%", url: "https://www.morningstar.com/news/globe-newswire/9889565/mortgage-rates-hold-steady-at-721", published: "2026-12-03"}
+
+research:
+  preface: "No new ideas this Sunday. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Oracle, one of your holdings, reports Monday after the close."
+    - "Micron reports Thursday, the week's AI memory test."
+    - "Friday brings triple witching and the Red Cat–Steyr tender deadline."
+  two_opportunities:
+    - title: "Oracle plan"
+      detail: "Write down which result or guidance would change your view on ORCL."
+    - title: "Rate check Thursday"
+      detail: "The next Freddie Mac survey should confirm the post-hike rate."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address your AI concentration directly. No trade suggested."
+  upcoming:
+    - {date: "Mon 14 Dec", event: "Oracle after close · Fed's Musalem"}
+    - {date: "Tue 15 Dec", event: "November PPI"}
+    - {date: "Wed 16 Dec", event: "November retail sales (date disputed)"}
+    - {date: "Thu 17 Dec", event: "Micron after close · Freddie Mac rates"}
+    - {date: "Fri 18 Dec", event: "Triple witching · Steyr tender closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
