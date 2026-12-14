@@ -1,0 +1,105 @@
+# The Kapoor Daily — Monday, 14 December 2026 (Edition No. 48).
+# Researched 2026-12-14 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-14
+  number: 48
+  researched_at: "2026-12-14T06:15:00-05:00"
+  research_window: "Primarily 11–14 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Futures readings vary by time (S&P 500 +0.57% to +0.8%). We print the range."
+    - "Crude at $77.20 comes from one premarket source; reasons for the drop weren't consistently reported."
+    - "A headline about renewed US military action against Iran couldn't be verified with a second source, so it isn't printed."
+
+lead: oracle-tonight
+
+market_snapshot:
+  - {label: "S&P 500 fut.", value: "+0.6% to +0.8%", change: "—", as_of: "Mon 14 Dec early, futures", src: "https://premarketdaily.com/2026/12/14/oracle-earnings-test-ai-trade-while-crude-oils-collapse-lifts-futures/"}
+  - {label: "S&P 500",   value: "7,066.17",  change: "−3.2% wk", as_of: "Fri 11 Dec close", src: "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php"}
+  - {label: "ORCL est.", value: "EPS $1.89", change: "rev. $21.32B", as_of: "consensus, FQ2", src: "https://www.tradingkey.com/analysis/stocks/us-stocks/262347560-oracle-earnings-tonight-orcl-102-29-trendline-15-percent-implied-move-december-14-2026-tradingkey"}
+  - {label: "Crude",     value: "≈$77.20",   change: "falling", as_of: "Mon 14 Dec early", src: "https://premarketdaily.com/2026/12/14/oracle-earnings-test-ai-trade-while-crude-oils-collapse-lifts-futures/"}
+  - {label: "30-yr mortgage", value: "7.21%", change: "latest confirmed", as_of: "Freddie Mac, 3 Dec", src: "https://www.morningstar.com/news/globe-newswire/9889565/mortgage-rates-hold-steady-at-721"}
+
+graphics: {}
+
+stories:
+  - id: oracle-tonight
+    section: brief
+    kind: news
+    headline: "Oracle reports tonight with a 15% implied move as investors test whether its debt-funded AI build-out pays off; futures rise as oil falls"
+    dek: "Analysts expect EPS of $1.89 on $21.3B in revenue. S&P 500 futures are up about 0.6–0.8%."
+    summary: >-
+      Oracle reports fiscal Q2 after the close. Options imply a move of about 15%, against a median post-earnings move of
+      8.9% over the past two years. The focus is whether its data-centre build-out can pay off, given Wall Street's
+      concern that it is borrowing heavily to fund AI capacity. Futures rose early Monday as crude fell to about $77,
+      after last week's 3.2% drop in the S&P 500. PPI is due Tuesday, retail sales midweek and Micron Thursday.
+    why: "Oracle's results test the debt side of the AI build-out, a growing concern after OpenAI's reported revenue shortfall."
+    me: "Oracle (ORCL) is one of your holdings, and options imply a large move tonight. Lower oil helps inflation, and in turn mortgage rates."
+    inference: "Our read: with a 15% implied move, guidance on capital spending and financing may matter more than the quarter's numbers."
+    event_date: 2026-12-14
+    sources:
+      - {name: "TradingKey — Oracle earnings tonight: 15% implied move", url: "https://www.tradingkey.com/analysis/stocks/us-stocks/262347560-oracle-earnings-tonight-orcl-102-29-trendline-15-percent-implied-move-december-14-2026-tradingkey", published: "2026-12-14"}
+      - {name: "Yahoo Finance — Futures waver with AI trade in focus", url: "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html", published: "2026-12-14"}
+      - {name: "Premarket Daily — Oracle earnings test AI trade while crude falls", url: "https://premarketdaily.com/2026/12/14/oracle-earnings-test-ai-trade-while-crude-oils-collapse-lifts-futures/", published: "2026-12-14"}
+    scores: {personal: 10, impact: 7, magnitude: 6, timeliness: 10, actionability: 5}
+    tickers: [ORCL, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Oil: crude fell to about $77 a barrel early Monday, per one premarket report.", src: "https://premarketdaily.com/2026/12/14/oracle-earnings-test-ai-trade-while-crude-oils-collapse-lifts-futures/", published: "2026-12-14"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Micron Thu."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Micron Thu."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Lower oil can help airline-engine demand outlook."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "PPI Tue."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "Weekly re-check tomorrow."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "Weekly disclosure today, if any."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Reports tonight; ≈15% implied move."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr tender closes Fri."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "Weekly re-check tomorrow."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "Futures higher."}
+  exposure_note: "Observation, not advice: an options-implied 15% move on Oracle is large for a single holding. Your position size determines what it means for you."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The last confirmed 30-year rate is 7.21% (3 Dec). Falling oil could ease inflation worries and long rates."
+  sources:
+    - {name: "Freddie Mac (GlobeNewswire) — 7.21%", url: "https://www.morningstar.com/news/globe-newswire/9889565/mortgage-rates-hold-steady-at-721", published: "2026-12-03"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Oracle, one of your holdings, reports tonight, with options implying a 15% move."
+    - "Futures are up as crude falls to about $77."
+    - "PPI comes Tuesday, retail sales midweek and Micron Thursday."
+  two_opportunities:
+    - title: "Oracle plan"
+      detail: "Compare tonight's results and capex guidance with the thresholds you wrote down."
+    - title: "Rate check Thursday"
+      detail: "The next Freddie Mac survey should confirm the post-hike rate."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address your AI concentration directly. No trade suggested."
+  upcoming:
+    - {date: "Mon 14 Dec", event: "Oracle after close"}
+    - {date: "Tue 15 Dec", event: "November PPI"}
+    - {date: "Wed 16 Dec", event: "November retail sales (date disputed)"}
+    - {date: "Thu 17 Dec", event: "Micron after close · Freddie Mac rates"}
+    - {date: "Fri 18 Dec", event: "Triple witching · Steyr tender closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
