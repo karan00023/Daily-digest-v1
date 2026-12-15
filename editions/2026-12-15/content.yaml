@@ -1,0 +1,121 @@
+# The Kapoor Daily — Tuesday, 15 December 2026 (Edition No. 49).
+# Researched 2026-12-15 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-15
+  number: 49
+  researched_at: "2026-12-15T06:15:00-05:00"
+  research_window: "Primarily 14–15 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic. A single unverified report
+    tying Monday's AI-financing worries to an Anthropic-linked data-centre project is noted below and not reported as fact.
+  data_notes:
+    - "Oracle's after-hours gain is reported at 3.3% to over 6%, and one source says it faded overnight. We print a range."
+    - "One source attributes Monday's AI worries partly to a halted data-centre project linked to Anthropic. We couldn't verify it, so it isn't in the story."
+    - "Oracle's adjusted EPS includes a $2.7B pre-tax gain on its Ampere stake sale, per one report."
+    - "The S&P 500's distance from its 6 Oct record (7,818.93) is our calculation from the reported close."
+
+lead: correction-oracle
+
+market_snapshot:
+  - {label: "S&P 500",   value: "6,984.58",  change: "−1.15%", as_of: "Mon 14 Dec close", src: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"}
+  - {label: "Nasdaq",    value: "23,308.75", change: "−1.18%", as_of: "Mon 14 Dec close", src: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"}
+  - {label: "Dow",       value: "48,499.55", change: "−1.01%", as_of: "Mon 14 Dec close", src: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"}
+  - {label: "ORCL",      value: "$98.60",    change: "+3–6% after hours", as_of: "Mon 14 Dec close", src: "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"}
+  - {label: "VIX",       value: "24.61",     change: "+5.85%", as_of: "Mon 14 Dec close", src: "https://bellrecap.com/stock-market-today-december-14-2026"}
+
+graphics: {}
+
+stories:
+  - id: correction-oracle
+    section: brief
+    kind: news
+    headline: "S&P 500 falls below 7,000 and back into correction territory; Oracle then beats, with cloud revenue up 80%, and rises after hours"
+    dek: "The S&P lost 1.15% as an early rally faded. Oracle's AI infrastructure revenue jumped 146%, but capex drove free cash flow deeply negative."
+    summary: >-
+      Stocks gave up early gains as banks and tech slid; the S&P 500 closed at 6,984.58, about 10.7% below its October
+      record by our calculation, and the VIX rose to 24.6. After the close, Oracle reported revenue up 38% to about
+      $22.1 billion (vs $21.3 billion expected) and adjusted EPS of $2.04 (vs $1.89), helped by a gain on its Ampere
+      stake. Cloud revenue rose 80% to $14.3 billion and infrastructure 146% to $10 billion, and cloud guidance of about
+      $15.8 billion topped estimates. But one report puts capital spending at $30.8 billion and free cash flow at −$24.4
+      billion. Shares rose 3–6% after hours from a $98.60 close. PPI is due today.
+    why: "Oracle shows strong AI demand alongside heavy debt-funded spending, the exact tension behind the market's AI worries."
+    me: "Oracle (ORCL), one of your holdings, beat on growth. Watch whether its after-hours gain holds against the market's weakness and the cash-burn questions."
+    inference: "Our read: strong growth answers the demand question; the negative free cash flow keeps the financing question open."
+    event_date: 2026-12-14
+    sources:
+      - {name: "CNBC — Oracle beats on earnings and guidance as cloud revenue jumps 80%", url: "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html", published: "2026-12-14"}
+      - {name: "Yahoo Finance (AP) — How major US stock indexes fared, 14 Dec 2026", url: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html", published: "2026-12-14"}
+      - {name: "TradingKey — Oracle after Q2: cash burn and backlog", url: "https://tradingkey.com/analysis/stocks/us-stocks/262349283-oracle-stock-forecast-after-q2-earnings-orcl-103-74-trendline-cash-burn-backlog-december-15-2026-tradingkey", published: "2026-12-15"}
+      - {name: "Bell Recap — S&P 500 falls 1.15% as banks, tech slide", url: "https://bellrecap.com/stock-market-today-december-14-2026", published: "2026-12-14"}
+    scores: {personal: 10, impact: 8, magnitude: 8, timeliness: 10, actionability: 4}
+    tickers: [ORCL, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Volatility: the VIX rose 5.85% to 24.61 on Monday.", src: "https://bellrecap.com/stock-market-today-december-14-2026", published: "2026-12-14"}
+
+portfolio:
+  verification: []
+  developments:
+    - ticker: ORCL
+      headline: "Oracle's backlog falls to $638B and free cash flow is reported at −$24.4B as capex hits $30.8B"
+      what: >-
+        Alongside the beat, one report puts quarterly capital spending at $30.8 billion, free cash flow at −$24.4 billion
+        and remaining performance obligations at $638 billion, down from the prior quarter.
+      signal: neutral
+      horizon: long-term
+      materiality: high
+      consider: "Check Oracle's 10-Q for the financing plan behind the capex. No trade suggested."
+      labels: {fact: "reported capex, FCF and backlog", inference: "importance of the financing plan"}
+      sources:
+        - {name: "Bay Area Brief — Oracle cloud infrastructure up 146%, RPO $638B", url: "https://thebayareabrief.com/articles/oracle-earnings-q2-fiscal-2027-cloud-infrastructure-146-percent-rpo-638-billion-stock-after-hours-dec-14-2026", published: "2026-12-14"}
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Micron Thu."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Micron Thu."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Dow −1.01%."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "PPI today."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Nasdaq −1.18%."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "Dow −1.01%."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq −1.18%."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "$98.60", as_of: "14 Dec close", note: "Beat; after-hours gain. See story."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr tender closes Fri."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 ≈10.7% off its record."}
+  exposure_note: "Observation, not advice: the S&P 500 is back in correction territory, and your AI holdings carry both the demand upside and the financing risk."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The last confirmed 30-year rate is 7.21% (3 Dec). The next survey is Thursday."
+  sources:
+    - {name: "Freddie Mac (GlobeNewswire) — 7.21%", url: "https://www.morningstar.com/news/globe-newswire/9889565/mortgage-rates-hold-steady-at-721", published: "2026-12-03"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "The S&P 500 closed below 7,000, about 10.7% off its record."
+    - "Oracle beat, with cloud revenue up 80%, but free cash flow was deeply negative."
+    - "PPI comes today, retail sales midweek and Micron Thursday."
+  two_opportunities:
+    - title: "Oracle review"
+      detail: "Compare the results with the thresholds you wrote down."
+    - title: "Rate check Thursday"
+      detail: "The next Freddie Mac survey is out Thursday."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address the correction directly. No trade suggested."
+  upcoming:
+    - {date: "Tue 15 Dec", event: "November PPI"}
+    - {date: "Wed 16 Dec", event: "November retail sales (date disputed)"}
+    - {date: "Thu 17 Dec", event: "Micron after close · Freddie Mac rates"}
+    - {date: "Fri 18 Dec", event: "Triple witching · Steyr tender closes"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
