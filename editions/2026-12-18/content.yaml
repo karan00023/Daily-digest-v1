@@ -1,0 +1,117 @@
+# The Kapoor Daily — Friday, 18 December 2026 (Edition No. 52).
+# Researched 2026-12-18 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-18
+  number: 52
+  researched_at: "2026-12-18T06:15:00-05:00"
+  research_window: "Primarily 17–18 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "We couldn't find a reliable explanation for Thursday's rally, so no cause is printed beyond 'chip-led'."
+    - "Nvidia's +11.75% comes from one closing recap."
+    - "Micron's after-hours move is reported from −4% to −8% depending on time. We print a range."
+    - "One secondary source reports Freddie Mac's 10 December rate at 7.23%; the 17 December reading wasn't found."
+
+lead: second-best-day
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,196.60",  change: "+3.19%", as_of: "Thu 17 Dec close", src: "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"}
+  - {label: "Nasdaq",    value: "24,420.18", change: "+4.1%", as_of: "Thu 17 Dec close", src: "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"}
+  - {label: "Dow",       value: "48,973.79", change: "+2.2% (+1,057)", as_of: "Thu 17 Dec close", src: "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"}
+  - {label: "MU rev.",   value: "$63.61B",   change: "+366% y/y", as_of: "fiscal Q1, reported 17 Dec", src: "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"}
+  - {label: "30-yr mortgage", value: "7.23%", change: "+2 bp (secondary source)", as_of: "Freddie Mac, 10 Dec", src: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026"}
+
+graphics: {}
+
+stories:
+  - id: second-best-day
+    section: brief
+    kind: news
+    headline: "Stocks have their second-best day of 2026 as chips soar — the Nasdaq jumps 4.1% — then Micron beats but slips after hours"
+    dek: "The S&P 500 rose 3.2% to 7,196.60, back within 8% of its record. Nvidia rose about 12%, per one recap."
+    summary: >-
+      All major indexes rallied: the S&P 500 rose 3.19%, the Nasdaq 4.1% to 24,420.18, and the Dow 1,057 points to
+      48,973.79. Chipmakers led, but we found no single reported cause. After the close, Micron reported record revenue
+      of $63.6 billion (up 366%) and adjusted EPS of $39.93, both above estimates, guided to about $68 billion and added
+      $36 billion to its buyback. Its guidance was less than 1% above consensus, and the shares, which had risen almost
+      18% in five sessions, fell 4–8% after hours. Today is the year's last triple witching, and Red Cat's Steyr tender
+      closes.
+    why: "Swings of 3–4% in a day show how unsettled the AI trade remains going into year-end."
+    me: "Your AMD and AVGO positions rallied with the chip group. Micron's after-hours dip could weigh on them today."
+    inference: "Our read: Micron's results confirm AI-memory demand; the after-hours dip looks like profit-taking after a run-up, not a demand scare."
+    event_date: 2026-12-17
+    sources:
+      - {name: "Yahoo Finance (AP) — How major US stock indexes fared, 17 Dec 2026", url: "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html", published: "2026-12-17"}
+      - {name: "StockAnalysis — Micron revenue grows 366% to $63.6B, guides to $68B", url: "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/", published: "2026-12-17"}
+      - {name: "Yahoo Finance — Micron shares slip despite record quarter", url: "https://finance.yahoo.com/markets/stocks/articles/micron-shares-slip-5-despite-214425369.html", published: "2026-12-17"}
+      - {name: "Swingfolio — US close 17 Dec 2026", url: "https://swingfolio.com/daily/us/2026-12-17/afternoon", published: "2026-12-17"}
+    scores: {personal: 10, impact: 8, magnitude: 9, timeliness: 10, actionability: 3}
+    tickers: [AMD, AVGO, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Week so far: the S&P 500 is up 1.9% and the Nasdaq 3.5% through Thursday; the Dow is about flat.", src: "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html", published: "2026-12-17"}
+
+portfolio:
+  verification: []
+  developments:
+    - ticker: RCAT
+      headline: "Red Cat's tender offer for Steyr Motors closes today"
+      what: "The €39-a-share offer by Red Cat's subsidiary for Steyr Motors AG is scheduled to close on 18 December. We found no update on acceptance levels."
+      signal: neutral
+      horizon: short-term
+      materiality: medium
+      consider: "Watch for Red Cat's announcement of the acceptance level and financing. No trade suggested."
+      labels: {fact: "offer terms and closing date", inference: "what to watch"}
+      sources:
+        - {name: "StockTitan — Red Cat sets Q3 date (offer terms)", url: "https://www.stocktitan.net/news/RCAT/red-cat-announces-third-quarter-2026-earnings-release-date-and-tagi9ewegyg5.html", published: "2026-10-20"}
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Chip rally; Micron dip after hours."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Chip rally; Micron dip after hours."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Dow +2.2%."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "No new driver found."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Nasdaq +4.1%."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "Dow +2.2%."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq +4.1%."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote 22 Dec."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Nasdaq +4.1%."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr tender closes today."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 +3.19% Thursday."}
+  exposure_note: "Observation, not advice: daily swings of 3–4% in the indexes are unusually large, and your AI-heavy holdings move even more."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "A secondary source puts the 10 December rate at 7.23%, the first reading after the hike. The 17 December survey wasn't found."
+  sources:
+    - {name: "The Mortgage Reports — Rates hold at 7.21% (10 Dec)", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Stocks had their second-best day of 2026, and the Nasdaq rose 4.1%."
+    - "Micron beat but slipped 4–8% after hours on thin guidance."
+    - "Today is triple witching, and the Red Cat–Steyr tender closes."
+  two_opportunities:
+    - title: "Weekend review"
+      detail: "Compare your portfolio's week with the S&P's +1.9% through Thursday."
+    - title: "Red Cat update"
+      detail: "Watch for the Steyr tender result."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address the volatility directly. No trade suggested."
+  upcoming:
+    - {date: "Fri 18 Dec", event: "Triple witching · Steyr tender closes"}
+    - {date: "Sun 20 Dec", event: "Week Ahead"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
+    - {date: "Fri 25 Dec", event: "Christmas — US markets closed"}
