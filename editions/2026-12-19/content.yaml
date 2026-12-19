@@ -1,0 +1,116 @@
+# The Kapoor Daily — Saturday, 19 December 2026 (Edition No. 53). Weekend edition.
+# Researched 2026-12-19 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-19
+  number: 53
+  researched_at: "2026-12-19T06:15:00-05:00"
+  research_window: "Primarily 18–19 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic. A brief item below mentions
+    Anthropic's share price; it is reporting only.
+  data_notes:
+    - "VIX readings differ slightly across sources (17.21–17.39). We print the lower-precision 'about 17'."
+    - "We found no announcement of the Red Cat–Steyr tender result. The acceptance period ended 18 December."
+    - "Anthropic's move and valuation come from closing recaps and aren't confirmed by a primary source."
+
+lead: three-day-rally
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,301.33",  change: "+1.46% (+3.33% wk)", as_of: "Fri 18 Dec close", src: "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"}
+  - {label: "Nasdaq",    value: "24,888.18", change: "+1.92% (+5.51% wk)", as_of: "Fri 18 Dec close", src: "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"}
+  - {label: "Dow",       value: "49,574.63", change: "+1.23% (+1.19% wk)", as_of: "Fri 18 Dec close", src: "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"}
+  - {label: "VIX",       value: "≈17",       change: "≈−15%", as_of: "Fri 18 Dec close", src: "https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026"}
+  - {label: "30-yr mortgage", value: "7.23%", change: "secondary source", as_of: "Freddie Mac, 10 Dec", src: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026"}
+
+graphics: {}
+
+stories:
+  - id: three-day-rally
+    section: brief
+    kind: news
+    headline: "Stocks rise for a third day to close out a winning week: the S&P 500 gains 3.3% and the Nasdaq 5.5%, even as Micron slides 6%"
+    dek: "The VIX fell about 15% to near 17. Friday was the year's last triple witching."
+    summary: >-
+      The S&P 500 rose 1.46% on Friday to 7,301.33, its third straight gain, the Nasdaq 1.92% to 24,888.18 and the Dow
+      1.23% to 49,574.63. On the week, the S&P rose 3.33%, the Nasdaq 5.51% and the Dow 1.19%, recovering from the
+      previous week's selloff. Micron closed down 6.22% after its earnings, and volatility eased sharply. The S&P is now
+      about 6.6% below its October record, by our calculation. Next week is shortened by Christmas.
+    why: "A strong week after a near-correction suggests the market has absorbed the Fed's hike, for now."
+    me: "Your tech-heavy holdings had a strong week. AMD and AVGO may have been pulled down Friday by Micron's slide."
+    inference: "Our read: the rebound came on easing volatility and chip strength; holiday-thin trading next week can exaggerate moves either way."
+    event_date: 2026-12-18
+    sources:
+      - {name: "CEO Economy — S&P 500 jumps 1.46% to 7,301.33", url: "https://ceoeconomy.com/article/nyse-market-close-2026-12-18", published: "2026-12-18"}
+      - {name: "StockTitan — Stocks close higher despite memory-chip losses", url: "https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026", published: "2026-12-18"}
+    scores: {personal: 9, impact: 7, magnitude: 7, timeliness: 10, actionability: 3}
+    tickers: [VTI, AMD, AVGO]
+    qr: true
+
+world_in_brief:
+  - {text: "Anthropic (ANT) shares rose about 12.8% to a record close ahead of joining the Nasdaq-100, per closing recaps. Disclosure: written by an Anthropic model; reporting only.", src: "https://swingfolio.com/daily/us/2026-12-18/afternoon", published: "2026-12-18"}
+
+portfolio:
+  verification: []
+  developments:
+    - ticker: RCAT
+      headline: "Steyr Motors tender acceptance period has ended; result not yet announced"
+      what: >-
+        Red Cat's €39-a-share offer needed 50% plus one share to succeed. B&C Holding (about 15%) had irrevocably agreed
+        to tender. Regulatory approvals in Austria, Italy, Australia and the UK are still required, with completion
+        expected in the first half of 2027.
+      signal: neutral
+      horizon: medium-term
+      materiality: medium
+      consider: "Watch for the acceptance-level announcement. No trade suggested."
+      labels: {fact: "offer terms and conditions", inference: "what to watch"}
+      sources:
+        - {name: "Red Cat (GlobeNewswire) — Proposed offer for Steyr Motors", url: "https://www.globenewswire.com/news-release/2026/10/19/3382970/0/en/index.html", published: "2026-10-19"}
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Strong week; Micron −6% Friday."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Strong week; Micron −6% Friday."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Dow +1.19% on the week."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Gold slid Friday (one report)."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Anthropic investor; ANT at record."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "Dow +1.19% on the week."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq +5.5% on the week."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "Weekly disclosure Monday, if any."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Shareholder vote Tuesday."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Strong week after earnings."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Tender result pending."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 +3.33% on the week."}
+  exposure_note: "Observation, not advice: Ocugen's shareholder vote is Tuesday, the one binary event for your holdings next week."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing this week."
+  market_reality: "Weekly review: a secondary source puts the post-hike 10 December rate at 7.23%. We couldn't confirm the 17 December survey."
+  sources:
+    - {name: "The Mortgage Reports — 10 Dec survey", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas this weekend. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "The S&P 500 rose 3.3% and the Nasdaq 5.5% this week."
+    - "The VIX fell to about 17 as volatility eased."
+    - "Ocugen's shareholder vote is Tuesday, and markets close Friday for Christmas."
+  two_opportunities:
+    - title: "Weekend review"
+      detail: "Compare your portfolio's week with the Nasdaq's +5.5%."
+    - title: "Ocugen prep"
+      detail: "Review the proxy materials before Tuesday's vote."
+  one_action: "Write down your risk tolerance and time horizon, so editions can address your holdings directly. No trade suggested."
+  upcoming:
+    - {date: "Sun 20 Dec", event: "Week Ahead"}
+    - {date: "Tue 22 Dec", event: "Ocugen shareholder vote"}
+    - {date: "Thu 24 Dec", event: "Christmas Eve — early close (expected)"}
+    - {date: "Fri 25 Dec", event: "Christmas — US markets closed"}
