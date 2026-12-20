@@ -1,0 +1,118 @@
+# The Kapoor Daily — Sunday, 20 December 2026 (Edition No. 54). Sunday edition with the Week Ahead.
+# Researched 2026-12-20 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-20
+  number: 54
+  researched_at: "2026-12-20T06:15:00-05:00"
+  research_window: "Primarily 15–20 Dec 2026, plus scheduled events for 21–25 Dec."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Correction: editions since early November listed an Ocugen shareholder vote on 22 December. Ocugen cancelled that meeting on 14 December (8-K filed 15 December). We missed this until today."
+    - "One week-ahead preview says markets price an 80%-plus chance of a January Fed move. We couldn't confirm it with CME data."
+    - "The Christmas Eve 1 p.m. close is from week-ahead previews."
+
+lead: week-ahead-christmas
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,301.33",  change: "+3.33% wk", as_of: "Fri 18 Dec close", src: "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"}
+  - {label: "Core PCE est.", value: "+0.2% m/m", change: "prior 3.3% y/y", as_of: "consensus, November", src: "https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week"}
+  - {label: "Q3 GDP est.", value: "4.3%",     change: "third estimate", as_of: "consensus", src: "https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week"}
+  - {label: "30-yr mortgage", value: "7.23%", change: "secondary source", as_of: "Freddie Mac, 10 Dec", src: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026"}
+
+graphics: {}
+
+stories:
+  - id: week-ahead-christmas
+    section: brief
+    kind: analysis
+    headline: "The Week Ahead: PCE inflation and final Q3 GDP land Wednesday in a Christmas-shortened week; markets close early Thursday and shut Friday"
+    dek: "Core PCE is expected to rise 0.2% on the month. Last week the S&P 500 gained 3.3%."
+    summary: >-
+      Consumer confidence comes Tuesday. Wednesday brings November PCE inflation, the third estimate of Q3 GDP (about
+      4.3% expected), durable goods and new home sales. Christmas Eve has jobless claims and a 1 p.m. close, and
+      markets are closed on Christmas Day. The Nasdaq-100 rebalancing also falls this week. One preview says markets
+      already lean toward another Fed hike in January, so a hot PCE reading would reinforce that. Stocks go into the
+      week after a three-day rally that put the S&P 500 back above 7,300.
+    why: "PCE is the Fed's preferred inflation gauge, and the last big data point of 2026."
+    me: "Thin holiday trading can magnify moves in your tech-heavy holdings. A hot PCE would pressure mortgage rates for your land search."
+    inference: "Our read: low-volume holiday weeks often drift, but a surprise in Wednesday's data could move markets more than usual."
+    event_date: 2026-12-20
+    sources:
+      - {name: "Schaeffer's — The week ahead: inflation, GDP data close out Christmas week", url: "https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week", published: "2026-12-17"}
+      - {name: "FXEmpire — The week ahead: PCE inflation test follows stock-market rebound", url: "https://www.fxempire.com/forecasts/article/the-week-ahead-pce-inflation-test-follows-stock-market-rebound-1653770", published: "2026-12-19"}
+      - {name: "Global-View — Christmas week PCE leads a short holiday week", url: "https://global-view.com/gv-radar-christmas-week-pce/", published: "2026-12-19"}
+    scores: {personal: 8, impact: 7, magnitude: 6, timeliness: 10, actionability: 4}
+    tickers: [VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Indexes: the Nasdaq-100 rebalancing takes effect this week, per week-ahead previews.", src: "https://www.newsbreak.com/tradingkey-331884976/5080978108449-the-week-ahead-final-us-q3-gdp-and-november-pce-due-on-same-day-nasdaq-100-index-rebalancing-us-stocks-early-close-for-christmas-week", published: "2026-12-19"}
+
+portfolio:
+  verification: []
+  developments:
+    - ticker: OCGN
+      headline: "Correction: Ocugen cancelled its 22 December special meeting; a smaller share-authorisation vote is planned for Q1 2027"
+      what: >-
+        Ocugen's 8-K says it cancelled the meeting, which was to vote on raising authorised common stock by 250 million
+        shares. It intends to call a new meeting, if needed, to seek a 199 million-share increase, to be held virtually
+        in the first quarter of 2027.
+      signal: neutral
+      horizon: medium-term
+      materiality: medium
+      consider: "A smaller authorisation request means less potential dilution than first proposed. Watch for the new proxy. No trade suggested."
+      labels: {fact: "cancellation and new proposal size", inference: "dilution implication"}
+      sources:
+        - {name: "SEC — Ocugen 8-K (meeting cancellation)", url: "https://www.sec.gov/Archives/edgar/data/0001372299/000162828026079322/ocgn-20261214.htm", published: "2026-12-15"}
+        - {name: "SEC — Ocugen DEFA14A (special meeting cancelled)", url: "https://www.sec.gov/Archives/edgar/data/0001372299/000162828026079323/defa-14aspecialmeetingcanc.htm", published: "2026-12-15"}
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Holiday week."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Holiday week."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Durable goods Wed."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "PCE Wed."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Anthropic investor."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "Weekly re-check Tuesday."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq-100 rebalance."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "Weekly disclosure Monday, if any."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "22 Dec vote cancelled. See story."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr tender result pending."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "Weekly re-check Tuesday."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 +3.33% last week."}
+  exposure_note: "Observation, not advice: with Ocugen's vote cancelled, no event is scheduled for your holdings this week beyond the macro data."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing this week."
+  market_reality: "Weekly review: the 10 December rate is reported at 7.23% by a secondary source. Freddie Mac's survey may come early this week because of Christmas."
+  sources:
+    - {name: "The Mortgage Reports — 10 Dec survey", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas this Sunday. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "PCE inflation and Q3 GDP land Wednesday."
+    - "Markets close at 1 p.m. on Christmas Eve and are shut on Christmas Day."
+    - "Correction: Ocugen's 22 December vote was cancelled; a smaller vote is planned for Q1 2027."
+  two_opportunities:
+    - title: "Year-end review"
+      detail: "Use the quiet week to compare your 2026 results with the S&P 500's."
+    - title: "Rate check"
+      detail: "Watch for an early Freddie Mac survey this week."
+  one_action: "Write down your risk tolerance and time horizon before year-end, so 2027 editions can address your holdings directly. No trade suggested."
+  upcoming:
+    - {date: "Tue 22 Dec", event: "Consumer confidence"}
+    - {date: "Wed 23 Dec", event: "PCE · Q3 GDP · durable goods · new home sales"}
+    - {date: "Thu 24 Dec", event: "Jobless claims · 1 p.m. early close"}
+    - {date: "Fri 25 Dec", event: "Christmas — US markets closed"}
+    - {date: "Q1 2027",    event: "Ocugen special meeting (planned)"}
