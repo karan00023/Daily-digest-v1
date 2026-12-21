@@ -1,0 +1,100 @@
+# The Kapoor Daily — Monday, 21 December 2026 (Edition No. 55).
+# Researched 2026-12-21 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-21
+  number: 55
+  researched_at: "2026-12-21T06:15:00-05:00"
+  research_window: "Primarily 18–21 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Futures readings vary by time (Nasdaq-100 +0.5% to +0.7%). We print the range."
+    - "Brent near $90 and a 10-year yield near 4.98% come from one feed at differing times, so they aren't printed in the market table."
+
+lead: holiday-week-opens
+
+market_snapshot:
+  - {label: "Nasdaq-100 fut.", value: "+0.5% to +0.7%", change: "—", as_of: "Mon 21 Dec early, futures", src: "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"}
+  - {label: "S&P 500 fut.",   value: "≈+0.4%", change: "—", as_of: "Mon 21 Dec early, futures", src: "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"}
+  - {label: "S&P 500",   value: "7,301.33",  change: "+3.33% wk", as_of: "Fri 18 Dec close", src: "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"}
+  - {label: "30-yr mortgage", value: "7.23%", change: "secondary source", as_of: "Freddie Mac, 10 Dec", src: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026"}
+
+graphics: {}
+
+stories:
+  - id: holiday-week-opens
+    section: brief
+    kind: news
+    headline: "Futures edge higher as the Christmas-shortened week opens on hopes of a year-end rally; PCE inflation comes Wednesday"
+    dek: "Nasdaq-100 futures are up about 0.5–0.7% after last week's 5.5% Nasdaq gain."
+    summary: >-
+      Reuters described futures inching higher on Monday, with chips and megacaps fuelling hopes of a year-end rally.
+      Last week the S&P 500 rose 3.3% and the Nasdaq 5.5%. Consumer confidence is due Tuesday; PCE inflation, the final
+      Q3 GDP estimate, durable goods and new home sales come Wednesday; Thursday is a 1 p.m. close and Friday a holiday.
+    why: "Wednesday's PCE is the last major inflation read of 2026 and will shape January Fed expectations."
+    me: "Thin trading this week can amplify moves in your chip and AI holdings in either direction."
+    inference: "Our read: the year-end rally depends on PCE not surprising to the upside."
+    event_date: 2026-12-21
+    sources:
+      - {name: "Investing.com (Reuters) — Futures edge up as chips, megacaps fuel year-end rally hopes", url: "https://za.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-4638334", published: "2026-12-21"}
+      - {name: "TipRanks — Holiday-shortened week kicks off with PCE data ahead", url: "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead", published: "2026-12-21"}
+      - {name: "Yahoo Finance — Futures edge higher to kick off Christmas week", url: "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html", published: "2026-12-21"}
+    scores: {personal: 8, impact: 6, magnitude: 5, timeliness: 10, actionability: 3}
+    tickers: [AMD, AVGO, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Last week: the Nasdaq Composite rose 5.5%, the S&P 500 3.3% and the Dow 1.2%.", src: "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead", published: "2026-12-21"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Chips lead futures."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Chips lead futures."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Durable goods Wed."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "PCE Wed."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Megacaps higher in futures."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "Weekly re-check tomorrow."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Megacaps higher in futures."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "Weekly disclosure today, if any."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote moved to Q1 2027."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr tender result pending."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "Weekly re-check tomorrow."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "Futures higher."}
+  exposure_note: "Observation, not advice: Wednesday's PCE is the week's one event likely to move all your holdings together."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The latest reported 30-year rate is 7.23% (10 Dec, secondary source). Freddie Mac may publish early this week."
+  sources:
+    - {name: "The Mortgage Reports — 10 Dec survey", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Futures are edging higher as the holiday week opens."
+    - "PCE inflation and final Q3 GDP land Wednesday."
+    - "Markets close at 1 p.m. Thursday and are shut Friday."
+  two_opportunities:
+    - title: "Year-end review"
+      detail: "Compare your 2026 results with the S&P 500's before the holidays."
+    - title: "Rate check"
+      detail: "Watch for an early Freddie Mac survey."
+  one_action: "Write down your risk tolerance and time horizon before year-end. No trade suggested."
+  upcoming:
+    - {date: "Tue 22 Dec", event: "Consumer confidence"}
+    - {date: "Wed 23 Dec", event: "PCE · Q3 GDP · durable goods · new home sales"}
+    - {date: "Thu 24 Dec", event: "Jobless claims · 1 p.m. early close"}
+    - {date: "Fri 25 Dec", event: "Christmas — US markets closed"}
