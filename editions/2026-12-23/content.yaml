@@ -1,0 +1,106 @@
+# The Kapoor Daily — Wednesday, 23 December 2026 (Edition No. 57).
+# Researched 2026-12-23 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-23
+  number: 57
+  researched_at: "2026-12-23T06:15:00-05:00"
+  research_window: "Primarily 22–23 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic. Today's lead mentions a decline in
+    Anthropic's shares; it is reporting only.
+  data_notes:
+    - "AP's 22 December pages mix year-to-date figures into the daily table. We use day-specific closes from other recaps."
+    - "The S&P 500's drop is reported as 0.35% or 0.42%. We print the close."
+    - "WTI's +3.3% and the 10-year at about 5.02% come from one recap."
+    - "This edition was written before the 8:30 a.m. PCE and GDP releases."
+
+lead: chip-export-vote
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,318.07",  change: "≈−0.4%", as_of: "Tue 22 Dec close", src: "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"}
+  - {label: "Nasdaq",    value: "24,745.98", change: "≈−1.1%", as_of: "Tue 22 Dec close", src: "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-tuesday-22594040.php"}
+  - {label: "Semis (SOX)", value: "−4.57%",  change: "1 day", as_of: "Tue 22 Dec close", src: "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"}
+  - {label: "10-yr Treasury", value: "≈5.02%", change: "—", as_of: "Tue 22 Dec close (one recap)", src: "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"}
+  - {label: "30-yr mortgage", value: "7.23%", change: "secondary source", as_of: "Freddie Mac, 10 Dec", src: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026"}
+
+graphics: {}
+
+stories:
+  - id: chip-export-vote
+    section: brief
+    kind: news
+    headline: "Chip stocks tumble 4.6% after a House vote to tighten AI chip exports to China, ending the S&P's four-day streak; PCE and GDP land today"
+    dek: "The Nasdaq fell about 1.1%. Oil jumped on Gulf tanker attacks, and the 10-year yield is near 5%."
+    summary: >-
+      A House vote to tighten AI chip export limits to China hit semiconductors: the PHLX index fell 4.57%, the Nasdaq
+      about 1.1% to 24,745.98 and the S&P 500 about 0.4% to 7,318.07, its first loss in five days. Motley Fool reports
+      that Anthropic's shares also fell. WTI crude rose about 3.3% on reports of tanker attacks in the Gulf, and one
+      recap puts the 10-year yield near 5.02%. November PCE inflation, the final Q3 GDP estimate, durable goods and new
+      home sales are due today; Thursday is a 1 p.m. close and Friday a holiday.
+    why: "Export rules cap the China revenue of US chipmakers, and higher oil adds to the inflation risk the Fed is fighting."
+    me: "AMD and AVGO, both your holdings, are directly exposed to China chip-export limits. A 5% 10-year yield keeps mortgage rates high."
+    inference: "Disclosure: written by an Anthropic model. Our read: a House vote is not yet law, but the chip group is pricing in the risk."
+    event_date: 2026-12-22
+    sources:
+      - {name: "Motley Fool — Anthropic falls amid tighter AI chip export limits", url: "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits", published: "2026-12-22"}
+      - {name: "CEO Economy — S&P 500 falls 0.42% as semiconductor index drops 4.57%", url: "https://ceoeconomy.com/article/nyse-market-close-2026-12-22", published: "2026-12-22"}
+      - {name: "Babypips — Market recap, 22 Dec 2026", url: "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22", published: "2026-12-22"}
+      - {name: "CT Post (AP) — How major US stock indexes fared, 22 Dec 2026", url: "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-tuesday-22594040.php", published: "2026-12-22"}
+    scores: {personal: 10, impact: 8, magnitude: 7, timeliness: 10, actionability: 4}
+    tickers: [AMD, AVGO, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Oil: WTI rose about 3.3% on reports of tanker attacks in the Gulf (one recap).", src: "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22", published: "2026-12-22"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Semis −4.6% on export vote."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Semis −4.6% on export vote."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Durable goods today."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Gulf tension; PCE today."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Anthropic investor; ANT fell."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq −1.1%."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote moved to Q1 2027."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Nasdaq −1.1%."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr tender result pending."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 −0.4% Tuesday."}
+  exposure_note: "Observation, not advice: export-control headlines have hit your chip holdings three times this month."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "With the 10-year near 5%, mortgage rates are unlikely to fall soon. The latest reported 30-year rate is 7.23% (10 Dec)."
+  sources:
+    - {name: "The Mortgage Reports — 10 Dec survey", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Chip stocks fell 4.6% after a House vote to tighten AI chip exports to China."
+    - "Oil jumped and the 10-year yield is near 5%."
+    - "PCE inflation and final Q3 GDP land at 8:30 a.m. today."
+  two_opportunities:
+    - title: "Export-rule watch"
+      detail: "Follow whether the Senate takes up the House chip-export bill."
+    - title: "Year-end review"
+      detail: "Compare your 2026 results with the S&P's roughly 7% gain."
+  one_action: "Read the PCE result after 8:30 and note whether core inflation is still rising. No trade suggested."
+  upcoming:
+    - {date: "Wed 23 Dec", event: "PCE · Q3 GDP · durable goods · new home sales"}
+    - {date: "Thu 24 Dec", event: "Jobless claims · 1 p.m. early close"}
+    - {date: "Fri 25 Dec", event: "Christmas — US markets closed"}
