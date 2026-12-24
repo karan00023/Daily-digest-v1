@@ -1,0 +1,105 @@
+# The Kapoor Daily — Thursday, 24 December 2026 (Edition No. 58).
+# Researched 2026-12-24 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-24
+  number: 58
+  researched_at: "2026-12-24T06:15:00-05:00"
+  research_window: "Primarily 23–24 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "The PCE figures come from market-news recaps; we could not reach the BEA release itself. Recaps disagree on the monthly details, so we print only the widely reported year-over-year rates."
+    - "One report says the Dow closed above 50,000 for the first time. We print the close, not the record claim."
+    - "US markets close early, at 1 p.m., today and are closed Friday for Christmas."
+
+lead: dow-50k-pce
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,378.44",  change: "+0.82%", as_of: "Wed 23 Dec close", src: "https://www.nasdaq.com/articles/stock-market-news-dec-23-2026"}
+  - {label: "Dow",       value: "50,106.46", change: "≈+0.65%", as_of: "Wed 23 Dec close", src: "https://www.nasdaq.com/articles/stock-market-news-dec-23-2026"}
+  - {label: "Nasdaq",    value: "25,028.96", change: "+1.14%", as_of: "Wed 23 Dec close", src: "https://www.nasdaq.com/articles/stock-market-news-dec-23-2026"}
+  - {label: "Core PCE (Nov, y/y)", value: "3.4%", change: "vs 3.3% est.", as_of: "Released 23 Dec", src: "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp"}
+  - {label: "Q3 GDP (3rd est.)", value: "4.3%", change: "unrevised", as_of: "Released 23 Dec", src: "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp"}
+
+graphics: {}
+
+stories:
+  - id: dow-50k-pce
+    section: brief
+    kind: news
+    headline: "The Dow closes above 50,000 as chips rebound on an extended US–China trade truce, even as core inflation hits a three-year high of 3.4%"
+    dek: "Hotter PCE keeps a January rate hike in play. Markets close at 1 p.m. today and are shut on Christmas."
+    summary: >-
+      Stocks recovered Tuesday's chip-led losses on Wednesday. The S&P 500 rose 0.82% to 7,378.44, the Nasdaq 1.14% to
+      25,028.96 and the Dow about 0.65% to 50,106.46. Chipmakers led after Washington announced a six-month extension of
+      its trade truce with China, and lower oil prices helped airlines. Earlier that day, the November PCE report showed
+      core inflation rising to 3.4% year over year, above the 3.3% consensus and a three-year high. Headline PCE was about
+      3.8%. Q3 GDP held at 4.3% in its third estimate. Recaps say traders see the data keeping a January Fed rate hike in
+      play.
+    why: "Inflation is moving the wrong way, but strong growth and the trade-truce extension are carrying stocks into year-end."
+    me: "The trade truce helps your chip holdings (AMD, AVGO) after Tuesday's export-vote selloff. Hotter inflation raises the odds that mortgage rates stay high."
+    inference: "Our read: the market is looking past one hot inflation print. Watch whether the January Fed meeting changes that."
+    event_date: 2026-12-23
+    sources:
+      - {name: "Nasdaq (Zacks) — Stock market news for 23 Dec 2026", url: "https://www.nasdaq.com/articles/stock-market-news-dec-23-2026", published: "2026-12-23"}
+      - {name: "Babypips — US core PCE Nov 2026 rose to 3.4% y/y; Q3 GDP holds at 4.3%", url: "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp", published: "2026-12-23"}
+      - {name: "Yahoo Finance (AP) — How major US stock indexes fared, 23 Dec 2026", url: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html", published: "2026-12-23"}
+    scores: {personal: 10, impact: 8, magnitude: 7, timeliness: 10, actionability: 4}
+    tickers: [AMD, AVGO, VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Trade: Washington announced a six-month extension of its trade truce with China.", src: "https://www.nasdaq.com/articles/stock-market-news-dec-23-2026", published: "2026-12-23"}
+  - {text: "Small caps: the Russell 2000 rose about 0.45% to 2,688.78.", src: "https://www.nasdaq.com/articles/stock-market-news-dec-23-2026", published: "2026-12-23"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Chips rebound on truce."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Chips rebound on truce."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash; rates may rise."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Core PCE 3.4%."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Nasdaq +1.1%."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq +1.1%."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote moved to Q1 2027."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Nasdaq +1.1%."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr tender result pending."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P 500 +0.8% Wednesday."}
+  exposure_note: "Observation, not advice: your chip holdings swung both ways this week on Washington's China policy."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "Core PCE at 3.4% makes a near-term drop in mortgage rates less likely. The latest reported 30-year rate is 7.23% (10 Dec, secondary source)."
+  sources:
+    - {name: "The Mortgage Reports — 10 Dec survey", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "The Dow closed at 50,106 and the S&P rose 0.8%."
+    - "Core PCE rose to 3.4%, a three-year high; Q3 GDP held at 4.3%."
+    - "The US–China trade truce was extended six months."
+  two_opportunities:
+    - title: "January Fed watch"
+      detail: "Hotter inflation keeps a January hike in play; watch the next Fed signals."
+    - title: "Year-end review"
+      detail: "Use the holiday break to compare your 2026 results with the S&P's gain."
+  one_action: "Enjoy the holiday. Markets close at 1 p.m. today. No trade suggested."
+  upcoming:
+    - {date: "Thu 24 Dec", event: "Jobless claims · 1 p.m. early close"}
+    - {date: "Fri 25 Dec", event: "Christmas — US markets closed"}
+    - {date: "Mon 28 Dec", event: "Markets reopen"}
