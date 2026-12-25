@@ -1,0 +1,104 @@
+# The Kapoor Daily — Friday, 25 December 2026 (Edition No. 59). Christmas Day.
+# Researched 2026-12-25 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-25
+  number: 59
+  researched_at: "2026-12-25T06:15:00-05:00"
+  research_window: "Primarily 24–25 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "US markets are closed today for Christmas. All prices are Thursday's 1 p.m. early-close levels."
+    - "One outlet puts the Nasdaq at 25,193.85 (+0.66%). We print the close two other outlets agree on."
+    - "A report that Anthropic shares hit a new high comes from one crypto news site. It's unconfirmed and not printed as fact."
+    - "The weekly gains come from one recap."
+
+lead: christmas-eve-close
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,430.93",  change: "+0.71% · ≈+1.8% wk", as_of: "Thu 24 Dec close (1 p.m.)", src: "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"}
+  - {label: "Dow",       value: "50,539.15", change: "+0.86% · ≈+2.0% wk", as_of: "Thu 24 Dec close (1 p.m.)", src: "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"}
+  - {label: "Nasdaq",    value: "25,187.15", change: "+0.63% · ≈+1.2% wk", as_of: "Thu 24 Dec close (1 p.m.)", src: "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"}
+  - {label: "Core PCE (Nov, y/y)", value: "3.4%", change: "3-yr high", as_of: "Released 23 Dec", src: "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp"}
+
+graphics: {}
+
+stories:
+  - id: christmas-eve-close
+    section: brief
+    kind: news
+    headline: "Stocks close higher on Christmas Eve, with the S&P 500 at its best close since mid-November; markets are shut today"
+    dek: "All three indexes posted weekly gains on the extended US–China trade truce. Megacaps led, and chip stocks lagged."
+    summary: >-
+      In Thursday's shortened session the Dow rose 0.86% to 50,539.15, the S&P 500 0.71% to 7,430.93 (its highest close
+      since 13 November) and the Nasdaq 0.63% to 25,187.15. The rally came from the six-month extension of the US–China
+      trade truce, led by megacap tech names including Alphabet and Meta. Chip stocks lagged on lingering export-control
+      worries. Volume was thin. For the holiday week the Dow rose about 2.0%, the S&P about 1.8% and the Nasdaq about
+      1.2%. US markets are closed today and reopen Monday 28 December.
+    why: "A strong holiday week puts the traditional Santa Claus rally window, the last five sessions of the year and the first two of January, off to a positive start."
+    me: "GOOGL, which you hold, was among Thursday's leaders. Your chip names (AMD, AVGO) lagged again on export worries."
+    inference: "Our read: thin holiday volume makes these moves less meaningful than usual."
+    event_date: 2026-12-24
+    sources:
+      - {name: "Spokesman-Review (Reuters) — Wall Street ends higher on Christmas Eve", url: "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/", published: "2026-12-24"}
+      - {name: "MLQ — S&P 500 hits highest close since Nov. 13", url: "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/", published: "2026-12-24"}
+      - {name: "FXBrokerTrust — US stocks end higher in early Christmas Eve close", url: "https://www.fxbrokertrust.com/insights/us-stocks-end-higher-in-early-christmas-eve-close", published: "2026-12-24"}
+    scores: {personal: 8, impact: 6, magnitude: 5, timeliness: 10, actionability: 2}
+    tickers: [VTI, GOOGL]
+    qr: true
+
+world_in_brief:
+  - {text: "Small caps: the Russell 2000 rose about 0.47% to roughly 2,701 on Thursday.", src: "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/", published: "2026-12-24"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Chips lagged Thursday."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Chips lagged Thursday."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Markets closed."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Led Thursday's gains."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Megacaps led."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "No weekly 8-K found."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote moved to Q1 2027."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr tender result pending."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P ≈+1.8% for the week."}
+  exposure_note: "Observation, not advice: megacap tech beat chips this week, a split between holdings you own in both groups."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today; listings are quiet over the holiday."
+  market_reality: "The latest reported 30-year rate is 7.23% (10 Dec, secondary source). Hotter inflation makes a near-term drop less likely."
+  sources:
+    - {name: "The Mortgage Reports — 10 Dec survey", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas on a market holiday. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "The S&P 500 closed at 7,430.93, its best close since 13 November."
+    - "All three indexes rose for the week on the US–China trade truce."
+    - "Markets are closed today and reopen Monday."
+  two_opportunities:
+    - title: "Santa Claus rally window"
+      detail: "The last five sessions of the year and the first two of January are under way."
+    - title: "Year-end review"
+      detail: "Use the long weekend to review your 2026 results."
+  one_action: "Merry Christmas. Nothing needs doing today. No trade suggested."
+  upcoming:
+    - {date: "Fri 25 Dec", event: "Christmas — US markets closed"}
+    - {date: "Mon 28 Dec", event: "Markets reopen"}
+    - {date: "Thu 31 Dec", event: "Last trading day of 2026"}
+    - {date: "Fri 1 Jan", event: "New Year's Day — markets closed"}
