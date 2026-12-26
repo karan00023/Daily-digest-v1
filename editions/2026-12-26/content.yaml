@@ -1,0 +1,117 @@
+# The Kapoor Daily — Saturday, 26 December 2026 (Edition No. 60).
+# Researched 2026-12-26 ~06:05–06:20 EST via web search.
+
+edition:
+  date: 2026-12-26
+  number: 60
+  researched_at: "2026-12-26T06:20:00-05:00"
+  research_window: "19–26 Dec 2026 (catch-up on Red Cat); primarily 25–26 Dec."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Correction: editions No. 54–59 (20–25 Dec) said the Red Cat–Steyr tender result was pending. Red Cat announced on 19 Dec that the 50%+1 minimum threshold had been reached. We regret the error."
+    - "The final acceptance figure had not been published in anything we found."
+    - "Bitcoin quotes vary by source and time, so we give a range."
+    - "US stock markets were closed Friday for Christmas. Equity levels are Thursday's 1 p.m. close."
+
+lead: rcat-steyr-threshold
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,430.93",  change: "+0.71% · ≈+1.8% wk", as_of: "Thu 24 Dec close (1 p.m.)", src: "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"}
+  - {label: "Dow",       value: "50,539.15", change: "+0.86%", as_of: "Thu 24 Dec close (1 p.m.)", src: "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"}
+  - {label: "Nasdaq",    value: "25,187.15", change: "+0.63%", as_of: "Thu 24 Dec close (1 p.m.)", src: "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"}
+  - {label: "Bitcoin",   value: "≈$48.9K–49.9K", change: "back below $50K", as_of: "25–26 Dec, varies by source", src: "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/"}
+
+graphics: {}
+
+stories:
+  - id: rcat-steyr-threshold
+    section: portfolio
+    kind: news
+    context: true
+    headline: "Red Cat clears the 50% threshold in its €205 million bid for Steyr Motors; four regulators must still approve"
+    dek: "Correction: earlier editions said the result was pending. Holdouts can still tender until 29 January."
+    summary: >-
+      Red Cat announced on 19 December that its €39-a-share cash offer for Austria's Steyr Motors had reached the minimum
+      acceptance threshold of 50% of share capital plus one share when the acceptance period ended on 18 December.
+      Shareholders who did not tender can still accept until 29 January 2027. The deal still needs foreign-investment
+      clearance in Austria, Italy, Australia and the UK, and completion is targeted for the first half of 2027. Red Cat
+      plans to delist Steyr after closing. Reports say Steyr shares trade below the €39 offer, a gap that reflects the
+      remaining regulatory risk.
+    why: "Clearing the threshold removes the biggest deal risk. Regulatory approvals are now what decides whether and when it closes."
+    me: "RCAT is one of your holdings. This is its largest acquisition, and buying engines in-house is a key part of its strategy."
+    inference: "Our read: the shares-below-offer gap suggests the market sees some, but limited, regulatory risk."
+    event_date: 2026-12-19
+    sources:
+      - {name: "Finviz (press release) — SMOT Acquisition offer: minimum acceptance threshold reached", url: "https://finviz.com/news/435383/voluntary-public-purchase-offer-by-smot-acquisition-gmbh-to-the-shareholders-of-steyr-motors-ag-minimum-acceptance-threshold-reached", published: "2026-12-19"}
+      - {name: "Quiver Quant — Red Cat reaches minimum acceptance threshold", url: "https://www.quiverquant.com/news/Red+Cat+Holdings+Reaches+Minimum+Acceptance+Threshold+in+Steyr+Motors+Offer", published: "2026-12-19"}
+      - {name: "Defense Daily — Red Cat closes in on acquisition of Steyr Motors", url: "https://www.defensedaily.com/red-cat-closes-in-on-acquisition-of-small-engine-manufacturer-steyr-motors/business-financial/", published: "2026-12-21"}
+    scores: {personal: 10, impact: 6, magnitude: 6, timeliness: 6, actionability: 4}
+    tickers: [RCAT]
+    qr: true
+
+world_in_brief:
+  - {text: "Bitcoin briefly topped $50,000 on Christmas Day before slipping back to about $48,900 early Saturday (Coinbase-based quote).", src: "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/", published: "2026-12-26"}
+  - {text: "Last week: the Dow rose about 2.0%, the S&P 500 1.8% and the Nasdaq 1.2% in the holiday-shortened week.", src: "https://www.fxbrokertrust.com/insights/us-stocks-end-higher-in-early-christmas-eve-close", published: "2026-12-24"}
+
+portfolio:
+  verification: []
+  developments:
+    - ticker: RCAT
+      headline: "Steyr tender clears the 50%+1 threshold"
+      what: "Announced 19 Dec. The acceptance period can be extended to 29 Jan 2027, and four regulatory approvals remain."
+      signal: bullish
+      horizon: "H1 2027"
+      materiality: high
+      consider: "Track the regulatory approvals and the final acceptance figure. No trade suggested."
+      labels: [fact]
+      sources:
+        - {name: "Quiver Quant", url: "https://www.quiverquant.com/news/Red+Cat+Holdings+Reaches+Minimum+Acceptance+Threshold+in+Steyr+Motors+Offer", published: "2026-12-19"}
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Chips lagged Thursday."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Chips lagged Thursday."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "No new data."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Led Thursday's gains."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Megacaps led."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "BTC back below $50K."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote moved to Q1 2027."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr threshold cleared (19 Dec)."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "BTC back below $50K."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P ≈+1.8% last week."}
+  exposure_note: "Observation, not advice: RCAT's Steyr deal adds currency and regulatory exposure (EUR, four jurisdictions) to your drone holding."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today; listings are quiet over the holiday."
+  market_reality: "The latest reported 30-year rate is 7.23% (10 Dec, secondary source). Core PCE at 3.4% makes a near-term drop less likely."
+  sources:
+    - {name: "The Mortgage Reports — 10 Dec survey", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Red Cat's Steyr bid cleared the 50% threshold on 19 Dec (correcting earlier editions)."
+    - "Bitcoin slipped back below $50,000 after a brief Christmas climb above it."
+    - "Stocks rose about 1.2–2.0% last week; markets reopen Monday."
+  two_opportunities:
+    - title: "RCAT deal tracker"
+      detail: "Watch for the final acceptance figure and the four regulatory approvals."
+    - title: "Year-end review"
+      detail: "Four trading days remain in 2026."
+  one_action: "Read Red Cat's 19 Dec release for the deal's remaining conditions. No trade suggested."
+  upcoming:
+    - {date: "Mon 28 Dec", event: "Markets reopen"}
+    - {date: "Thu 31 Dec", event: "Last trading day of 2026"}
+    - {date: "Fri 1 Jan", event: "New Year's Day — markets closed"}
+    - {date: "Fri 29 Jan", event: "Steyr additional acceptance period ends"}
