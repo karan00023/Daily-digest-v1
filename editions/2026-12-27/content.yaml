@@ -1,0 +1,103 @@
+# The Kapoor Daily — Sunday, 27 December 2026 (Edition No. 61).
+# Researched 2026-12-27 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-27
+  number: 61
+  researched_at: "2026-12-27T06:15:00-05:00"
+  research_window: "24–27 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "No US equity trading since Thursday's 1 p.m. close. All stock levels are from then."
+    - "The core PCE consensus is given as 3.3% by some recaps and 3.2% by FactSet (per Reuters). Either way, the 3.4% result was above expectations."
+    - "We found no full economic calendar for 28 Dec–1 Jan beyond Reuters' preview."
+
+lead: week-ahead-fed-minutes
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,430.93",  change: "≈+1.8% last week", as_of: "Thu 24 Dec close (1 p.m.)", src: "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"}
+  - {label: "Dow",       value: "50,539.15", change: "≈+2.0% last week", as_of: "Thu 24 Dec close (1 p.m.)", src: "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"}
+  - {label: "Nasdaq",    value: "25,187.15", change: "≈+1.2% last week", as_of: "Thu 24 Dec close (1 p.m.)", src: "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"}
+  - {label: "Fed funds", value: "4.00–4.25%", change: "hiked 9 Dec", as_of: "Current target range", src: "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"}
+
+graphics: {}
+
+stories:
+  - id: week-ahead-fed-minutes
+    section: brief
+    kind: news
+    headline: "The year's last week: investors will comb Wednesday's Fed minutes for clues on 2027 rate hikes, in thin holiday trading"
+    dek: "The Fed raised rates on 8–9 December and signalled more hikes. Markets are betting on another as soon as January."
+    summary: >-
+      A Reuters preview says the main scheduled event this week is Wednesday's release of minutes from the Fed's 8–9
+      December meeting. At that meeting the Fed raised rates and signalled further hikes in 2027, its second hike of 2026.
+      Markets have been betting on another increase as soon as January, and last week's 3.4% core PCE reading supported
+      that view. Trading volume is expected to be light, with many investors away. Stocks enter the week near their best
+      levels since mid-November after a week of gains. Thursday is the last trading day of 2026, and markets are closed
+      on New Year's Day. Fourth-quarter earnings season starts in January.
+    why: "The minutes will show how many policymakers want further hikes, which affects bond yields, mortgage rates and stock valuations next year."
+    me: "Higher-for-longer rates matter for your mortgage-rate-sensitive land search and for growth-heavy holdings such as TSLA, MSTR and RCAT."
+    inference: "Our read: in thin markets, a hawkish surprise in the minutes could move prices more than usual."
+    event_date: 2026-12-24
+    sources:
+      - {name: "Kitco (Reuters) — Wall St Week Ahead: investors eye Fed minutes to close out volatile year", url: "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us", published: "2026-12-24"}
+      - {name: "Marianas Variety (Reuters) — Wall Street week ahead", url: "https://www.mvariety.com/business/business_news/wall-street-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/article_814ded9b-396f-440a-99c2-3f06d8e97ffe.html", published: "2026-12-24"}
+    scores: {personal: 8, impact: 7, magnitude: 5, timeliness: 9, actionability: 3}
+    tickers: [VTI, TSLA, MSTR]
+    qr: true
+
+world_in_brief:
+  - {text: "Deal watch: Red Cat's Steyr Motors bid cleared its 50% threshold on 19 Dec; four regulatory approvals remain.", src: "https://www.quiverquant.com/news/Red+Cat+Holdings+Reaches+Minimum+Acceptance+Threshold+in+Steyr+Motors+Offer", published: "2026-12-19"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Export-rule headlines."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Export-rule headlines."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Yield tracks Fed."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Fed minutes Wed."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Megacaps led last week."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "8-K usually Mondays."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote moved to Q1 2027."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr regulatory approvals pending."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "Q4 deliveries due early Jan."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P ≈+1.8% last week."}
+  exposure_note: "Observation, not advice: FDRXX is your only holding that benefits directly from higher rates."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "With the Fed signalling more hikes, mortgage rates are unlikely to fall soon. The latest reported 30-year rate is 7.23% (10 Dec, secondary source)."
+  sources:
+    - {name: "The Mortgage Reports — 10 Dec survey", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Fed minutes on Wednesday are the week's main event."
+    - "Markets expect another rate hike as soon as January."
+    - "Thursday is the last trading day of 2026; markets are closed on New Year's Day."
+  two_opportunities:
+    - title: "Year-end review"
+      detail: "Four trading days remain. Compare your 2026 results with the S&P."
+    - title: "Rate planning"
+      detail: "If you're financing land, model a 7%+ mortgage."
+  one_action: "Write down your risk tolerance and time horizon before the new year. No trade suggested."
+  upcoming:
+    - {date: "Mon 28 Dec", event: "Markets reopen"}
+    - {date: "Wed 30 Dec", event: "Fed minutes (8–9 Dec meeting)"}
+    - {date: "Thu 31 Dec", event: "Last trading day of 2026"}
+    - {date: "Fri 1 Jan", event: "New Year's Day — markets closed"}
