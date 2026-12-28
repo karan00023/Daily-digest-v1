@@ -1,0 +1,114 @@
+# The Kapoor Daily — Monday, 28 December 2026 (Edition No. 62).
+# Researched 2026-12-28 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-28
+  number: 62
+  researched_at: "2026-12-28T06:15:00-05:00"
+  research_window: "21–28 Dec 2026 (catch-up on Strategy filings); primarily 27–28 Dec."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "We found no futures quotes for this morning. Stock levels are Thursday's 1 p.m. close."
+    - "Strategy usually files its weekly 8-K on Mondays. Today's filing, if any, was not out when we went to press. The figures below are from the 21 Dec 8-K on SEC EDGAR."
+    - "Catch-up: earlier editions (22–27 Dec) said no weekly Strategy 8-K was found. The 21 Dec filing was on EDGAR."
+
+lead: mstr-8k-dec21
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,430.93",  change: "≈+1.8% last week", as_of: "Thu 24 Dec close (1 p.m.)", src: "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"}
+  - {label: "Dow",       value: "50,539.15", change: "≈+2.0% last week", as_of: "Thu 24 Dec close (1 p.m.)", src: "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"}
+  - {label: "Nasdaq",    value: "25,187.15", change: "≈+1.2% last week", as_of: "Thu 24 Dec close (1 p.m.)", src: "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"}
+  - {label: "Bitcoin",   value: "≈$48.9K–49.9K", change: "below $50K", as_of: "25–26 Dec, varies by source", src: "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/"}
+
+graphics: {}
+
+stories:
+  - id: mstr-8k-dec21
+    section: portfolio
+    kind: news
+    context: true
+    headline: "Strategy sold $629.5 million of stock in a week but put only $68 million into bitcoin; most went to buying back its preferred shares and to cash"
+    dek: "A 21 Dec SEC filing shows the bitcoin treasury company spending more on buybacks and cash reserves than on bitcoin."
+    summary: >-
+      Strategy's 8-K dated 21 December reports selling 10,933,462 MSTR shares for net proceeds of $629.5 million. About
+      $68.3 million went to bitcoin purchases, $328.3 million to repurchasing its STRC preferred stock and $232.9 million
+      to cash. The week before, its 14 December 8-K reported selling 5,548,373 shares, with $23.8 million going to
+      bitcoin. That filing also raised the board's repurchase program for its "digital credit" preferred securities from
+      $4.0 billion to $5.0 billion. Strategy usually files its weekly update on Mondays, so another may come today.
+    why: "Diluting common shareholders to buy back preferred stock and hold cash, rather than to buy bitcoin, is a shift in how Strategy uses its capital."
+    me: "MSTR is one of your holdings. Share sales dilute existing holders, and less of the money is going into bitcoin."
+    inference: "Our read: the company appears to be shoring up its balance sheet while bitcoin trades below $50,000. Watch whether this continues."
+    event_date: 2026-12-21
+    sources:
+      - {name: "SEC EDGAR — Strategy Inc Form 8-K (21 Dec 2026)", url: "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526504333/mstr-20261221.htm", published: "2026-12-21"}
+      - {name: "SEC EDGAR — Strategy Inc Form 8-K (14 Dec 2026)", url: "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526495265/mstr-20261214.htm", published: "2026-12-14"}
+    scores: {personal: 10, impact: 6, magnitude: 6, timeliness: 6, actionability: 4}
+    tickers: [MSTR]
+    qr: true
+
+world_in_brief:
+  - {text: "Markets reopen today after Christmas. Fed minutes are due Wednesday, and Thursday is the last trading day of 2026.", src: "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us", published: "2026-12-24"}
+  - {text: "Red Cat's Steyr Motors bid cleared its 50% threshold on 19 Dec. Four regulatory approvals remain, and holdouts can tender until 29 Jan.", src: "https://www.quiverquant.com/news/Red+Cat+Holdings+Reaches+Minimum+Acceptance+Threshold+in+Steyr+Motors+Offer", published: "2026-12-19"}
+
+portfolio:
+  verification: []
+  developments:
+    - ticker: MSTR
+      headline: "8-K: $629.5M raised; $68.3M to bitcoin, $328.3M to STRC buybacks"
+      what: "Filed 21 Dec. 10.9M MSTR shares sold. The 14 Dec 8-K raised the preferred-stock buyback program to $5.0B."
+      signal: neutral
+      horizon: "Ongoing"
+      materiality: high
+      consider: "Watch today's 8-K for whether the mix continues. No trade suggested."
+      labels: [fact]
+      sources:
+        - {name: "SEC EDGAR 8-K", url: "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526504333/mstr-20261221.htm", published: "2026-12-21"}
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Export-rule headlines."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Export-rule headlines."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Yield tracks Fed."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Fed minutes Wed."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Megacaps led last week."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "8-K: buybacks and cash over bitcoin."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote moved to Q1 2027."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr approvals pending."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "BTC below $50K."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "Q4 deliveries due early Jan."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "Markets reopen today."}
+  exposure_note: "Observation, not advice: MSTR and RIOT both depend on bitcoin, which is back below $50,000."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The latest reported 30-year rate is 7.23% (10 Dec, secondary source). Fed minutes on Wednesday may move rates."
+  sources:
+    - {name: "The Mortgage Reports — 10 Dec survey", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Strategy's latest 8-K put just $68M of $629.5M raised into bitcoin."
+    - "Markets reopen today, and Fed minutes come Wednesday."
+    - "Four trading days remain in 2026."
+  two_opportunities:
+    - title: "MSTR filing watch"
+      detail: "A new weekly 8-K may land today on SEC EDGAR."
+    - title: "Year-end review"
+      detail: "Compare your 2026 results with the S&P before Thursday's close."
+  one_action: "Skim today's Strategy 8-K, if one is filed, for the use of proceeds. No trade suggested."
+  upcoming:
+    - {date: "Mon 28 Dec", event: "Markets reopen · possible MSTR 8-K"}
+    - {date: "Wed 30 Dec", event: "Fed minutes (8–9 Dec meeting)"}
+    - {date: "Thu 31 Dec", event: "Last trading day of 2026"}
+    - {date: "Fri 1 Jan", event: "New Year's Day — markets closed"}
