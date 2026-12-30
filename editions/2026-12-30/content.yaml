@@ -1,0 +1,104 @@
+# The Kapoor Daily — Wednesday, 30 December 2026 (Edition No. 64).
+# Researched 2026-12-30 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-30
+  number: 64
+  researched_at: "2026-12-30T06:15:00-05:00"
+  research_window: "Primarily 28–30 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Percent changes differ slightly by outlet (S&P −0.3% to −0.35%). We print AP's closing levels."
+    - "Cuba coverage we found is dated 28 Dec. We found no reports of Cuban retaliation as of press time."
+    - "The size of Tuesday's rise in Treasury yields is not given in the recaps we found."
+
+lead: tech-slide-fed-minutes
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,393.40",  change: "−0.3%", as_of: "Tue 29 Dec close", src: "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-tuesday-22601829.php"}
+  - {label: "Dow",       value: "50,455.94", change: "−0.1%", as_of: "Tue 29 Dec close", src: "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-tuesday-22601829.php"}
+  - {label: "Nasdaq",    value: "24,936.33", change: "−0.6% (−1.0% wk)", as_of: "Tue 29 Dec close", src: "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-tuesday-22601829.php"}
+  - {label: "Russell 2000", value: "2,686.33", change: "−0.2%", as_of: "Tue 29 Dec close", src: "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-tuesday-22601829.php"}
+
+graphics: {}
+
+stories:
+  - id: tech-slide-fed-minutes
+    section: brief
+    kind: news
+    headline: "Tech drags stocks lower for a second day as Micron slides and Treasury yields rise; Fed minutes due this afternoon"
+    dek: "The Nasdaq is down 1% this week. Two trading days remain in 2026."
+    summary: >-
+      Stocks fell for a second straight session on Tuesday. The S&P 500 lost 0.3% to 7,393.40, the Nasdaq 0.6% to
+      24,936.33 and the Dow 0.1% to 50,455.94. Micron led a tech sell-off, and rising Treasury yields added pressure.
+      About 58% of S&P 500 stocks fell. For the week so far the Nasdaq is down 1.0% and the S&P 0.5%. This afternoon the
+      Fed releases minutes from its 8–9 December meeting, where it raised rates and signalled more hikes in 2027.
+      Investors will look for how many officials favour a January move. Thursday is the year's last trading day.
+    why: "Rising yields and hawkish Fed signals are the main pressure on tech valuations going into 2027."
+    me: "Your tech-heavy holdings (AMD, AVGO, MSFT, GOOGL, ORCL) are most exposed to rising yields. Micron's slide shows how sentiment toward chips has turned."
+    inference: "Our read: the Santa Claus rally is stalling. The minutes could decide how the year ends."
+    event_date: 2026-12-29
+    sources:
+      - {name: "Chron (AP) — How major US stock indexes fared, 29 Dec 2026", url: "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-tuesday-22601829.php", published: "2026-12-29"}
+      - {name: "Motley Fool — Nasdaq slides as Micron leads tech sell-off and Treasury yields rise", url: "https://fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise", published: "2026-12-29"}
+      - {name: "Kitco (Reuters) — Wall St Week Ahead: Fed minutes", url: "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us", published: "2026-12-24"}
+    scores: {personal: 9, impact: 7, magnitude: 5, timeliness: 10, actionability: 3}
+    tickers: [VTI, AMD, AVGO]
+    qr: true
+
+world_in_brief:
+  - {text: "Cuba: President Díaz-Canel called Monday's US strikes cowardly aggression and said Cuba would respond forcefully to further attacks. Trump said he did not expect immediate further strikes.", src: "https://cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/", published: "2026-12-28"}
+  - {text: "Allies: Germany, the UK and France criticised the strikes or urged restraint. The FAA temporarily barred US carriers from Cuban airspace.", src: "https://www.aljazeera.com/amp/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba", published: "2026-12-28"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Micron-led chip slide."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Micron-led chip slide."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Yields rising."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Fed minutes today."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Nasdaq −0.6%."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq −0.6%."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "855K BTC (20 Dec)."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote moved to Q1 2027."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Nasdaq −0.6%."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr approvals pending."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "Q4 deliveries due early Jan."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P −0.5% this week."}
+  exposure_note: "Observation, not advice: rising yields help your cash fund (FDRXX) and pressure your growth holdings at the same time."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "Treasury yields rose Tuesday, which tends to push mortgage rates up. The latest reported 30-year rate is 7.23% (10 Dec, secondary source)."
+  sources:
+    - {name: "The Mortgage Reports — 10 Dec survey", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Stocks fell for a second day; the Nasdaq is down 1% this week."
+    - "Micron led a tech sell-off as Treasury yields rose."
+    - "Fed minutes come out at 2 p.m. today."
+  two_opportunities:
+    - title: "Fed minutes read"
+      detail: "Look for how many officials back a January hike."
+    - title: "Year-end review"
+      detail: "Two trading days remain in 2026."
+  one_action: "Read the Fed minutes coverage this afternoon. No trade suggested."
+  upcoming:
+    - {date: "Wed 30 Dec", event: "Fed minutes, 2 p.m. ET"}
+    - {date: "Thu 31 Dec", event: "Last trading day of 2026"}
+    - {date: "Fri 1 Jan", event: "New Year's Day — markets closed"}
+    - {date: "Early Jan", event: "TSLA Q4 deliveries · Q4 earnings season begins"}
