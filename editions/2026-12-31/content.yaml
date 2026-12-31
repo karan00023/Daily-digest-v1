@@ -1,0 +1,108 @@
+# The Kapoor Daily — Thursday, 31 December 2026 (Edition No. 65). New Year's Eve.
+# Researched 2026-12-31 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2026-12-31
+  number: 65
+  researched_at: "2026-12-31T06:15:00-05:00"
+  research_window: "Primarily 30–31 Dec 2026."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Some versions of AP's 30 Dec table show the Dow 'up 4%' and the Nasdaq 'up 6.4%'. Those are year-to-date figures, not Wednesday's moves."
+    - "January hike odds of 83–85% come from different outlets and times, citing CME FedWatch. They are not live."
+    - "One outlet gives the December rate range as 4.25–4.50%. That conflicts with all other sources, so we print 4.00–4.25%."
+
+lead: fed-minutes-hawkish
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,331.44",  change: "−0.8% (−1.3% wk)", as_of: "Wed 30 Dec close", src: "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"}
+  - {label: "Dow",       value: "49,962.51", change: "−1.0% (≈+4% YTD)", as_of: "Wed 30 Dec close", src: "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"}
+  - {label: "Nasdaq",    value: "24,729.82", change: "−0.8% (≈+6.4% YTD)", as_of: "Wed 30 Dec close", src: "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"}
+  - {label: "Russell 2000", value: "2,645.17", change: "−1.5%", as_of: "Wed 30 Dec close", src: "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"}
+  - {label: "Jan hike odds", value: "≈83–85%", change: "CME FedWatch (cited)", as_of: "30 Dec, after minutes", src: "https://particle.news/story/fed-releases-december-meeting-minutes-as-markets-price-a-january-rate-increase"}
+
+graphics: {}
+
+stories:
+  - id: fed-minutes-hawkish
+    section: brief
+    kind: news
+    headline: "Fed minutes show 'almost all' officials expect more rate hikes, and some float bigger moves; the Dow slips below 50,000 on the year's second-to-last day"
+    dek: "Markets price a January hike at about 85%. Stocks fell for a third day ahead of today's final 2026 session."
+    summary: >-
+      Minutes of the Fed's 8–9 December meeting, released Wednesday, showed almost all officials expect further rate
+      hikes. A small number said a move larger than a quarter point could become appropriate if inflation fails to make
+      convincing progress toward 2%. The minutes did not say when. The December hike, to 4.00–4.25%, was unanimous.
+      Projections show nine of 18 officials expecting two hikes in 2027 and eight expecting three. Futures price roughly
+      an 83–85% chance of a hike at the 26–27 January meeting. The 8 January jobs report and 13 January CPI are the next
+      tests. Stocks fell for a third day: the S&P 500 lost 0.8% to 7,331.44, the Dow 1.0% to 49,962.51 and the Nasdaq
+      0.8% to 24,729.82. Alphabet fell 1.2% and Nvidia 2.5% amid fresh doubts about the AI trade.
+    why: "The Fed is signalling a tightening cycle that could speed up, which affects borrowing costs, mortgage rates and stock valuations in 2027."
+    me: "GOOGL, which you hold, fell 1.2%. Higher-for-longer rates weigh on growth names (TSLA, MSTR, RCAT) and keep land financing expensive."
+    inference: "Our read: the year is ending on a hawkish note. January's jobs and CPI data matter more than usual."
+    event_date: 2026-12-30
+    sources:
+      - {name: "ABC News (AP) — How major US stock indexes fared, 30 Dec 2026", url: "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383", published: "2026-12-30"}
+      - {name: "TheStreet Pro — Fed minutes: 'almost all' see more hikes, but they don't say when", url: "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when", published: "2026-12-30"}
+      - {name: "Particle — Fed releases December minutes as markets price a January increase", url: "https://particle.news/story/fed-releases-december-meeting-minutes-as-markets-price-a-january-rate-increase", published: "2026-12-30"}
+      - {name: "Babypips — Market recap, 30 Dec 2026", url: "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-30", published: "2026-12-30"}
+    scores: {personal: 9, impact: 9, magnitude: 7, timeliness: 10, actionability: 4}
+    tickers: [VTI, GOOGL, FDRXX]
+    qr: true
+
+world_in_brief:
+  - {text: "Small caps fell hardest: the Russell 2000 dropped 1.5% on Wednesday.", src: "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383", published: "2026-12-30"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "AI-trade doubts; Nvidia −2.5%."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "AI-trade doubts; Nvidia −2.5%."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Yield likely rises if Fed hikes."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Dow −1.0%."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Hawkish Fed."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "−1.2% Wednesday (AP)."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq −0.8%."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "855K BTC (20 Dec)."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote moved to Q1 2027."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "Nasdaq −0.8%."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr approvals pending."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "Q4 deliveries due early Jan."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "Russell −1.5%; broad selling."}
+  exposure_note: "Observation, not advice: the Fed's bias toward hikes is the biggest common risk across your holdings going into 2027."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "With a January hike priced at about 85%, mortgage rates are more likely to rise than fall. The latest reported 30-year rate is 7.23% (10 Dec, secondary source)."
+  sources:
+    - {name: "The Mortgage Reports — 10 Dec survey", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Fed minutes: almost all officials expect more hikes, and some float bigger ones."
+    - "Markets price a January hike at about 85%."
+    - "Stocks fell for a third day; the Dow closed below 50,000."
+  two_opportunities:
+    - title: "January data calendar"
+      detail: "The 8 Jan jobs report and 13 Jan CPI will likely decide the 27 Jan Fed move."
+    - title: "Year-end snapshot"
+      detail: "Today is the last trading day of 2026. Note your year-end values for the record."
+  one_action: "Write down your 2026 year-end portfolio value after today's close as a baseline for 2027. No trade suggested."
+  upcoming:
+    - {date: "Thu 31 Dec", event: "Last trading day of 2026"}
+    - {date: "Fri 1 Jan", event: "New Year's Day — markets closed"}
+    - {date: "Fri 8 Jan", event: "December jobs report"}
+    - {date: "Wed 13 Jan", event: "December CPI"}
+    - {date: "26–27 Jan", event: "FOMC meeting"}
