@@ -1,0 +1,105 @@
+# The Kapoor Daily — Friday, 1 January 2027 (Edition No. 66). New Year's Day.
+# Researched 2027-01-01 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2027-01-01
+  number: 66
+  researched_at: "2027-01-01T06:15:00-05:00"
+  research_window: "Primarily 31 Dec 2026 – 1 Jan 2027."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "US markets are closed today for New Year's Day."
+    - "We found the S&P 500's 31 Dec close but not the Dow's or the Nasdaq's, so we print their annual gains only."
+    - "Some reports cite the Nasdaq 100 (+8%) rather than the Nasdaq Composite (+5.38%). We use the Composite."
+
+lead: year-2026-wrap
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,265.61", change: "≈−0.9% day · +6.14% in 2026", as_of: "Thu 31 Dec close", src: "https://www.tradingview.com/news/tradingview:bc713da30094b:0-spx-s-p-500-ends-2026-with-6-gain-as-us-equities-deliver-weakest-year-since-2022/"}
+  - {label: "Nasdaq (2026)", value: "+5.38%", change: "Q4 −8.8%", as_of: "Full year 2026", src: "https://finance.yahoo.com/markets/world-indices/articles/factbox-p-500-advances-2026-234209562.html"}
+  - {label: "Dow (2026)",    value: "+3.03%", change: "4th straight up year", as_of: "Full year 2026", src: "https://finance.yahoo.com/markets/world-indices/articles/factbox-p-500-advances-2026-234209562.html"}
+  - {label: "S&P Q4 2026",   value: "−5%", change: "down 4 straight months", as_of: "Sep–Dec 2026", src: "https://finance.yahoo.com/markets/world-indices/articles/factbox-p-500-advances-2026-234209562.html"}
+
+graphics: {}
+
+stories:
+  - id: year-2026-wrap
+    section: brief
+    kind: news
+    headline: "2026 ends with modest gains, the S&P 500 up 6.1%, after a late slump: stocks fell for four straight months, something unseen since 1941"
+    dek: "It was the fourth straight up year for all three indexes but the weakest since 2022. The Nasdaq lost 8.8% in Q4."
+    summary: >-
+      The S&P 500 fell about 0.9% on the year's final day to 7,265.61 and finished 2026 up 6.14%. The Nasdaq Composite
+      gained 5.38% and the Dow 3.03%. All three rose for a fourth straight year, but this was their weakest year since
+      2022. The gains came early: the S&P fell in each of the last four months of the year, which had not happened since
+      1941, and lost 5% in the fourth quarter. The Nasdaq lost 8.8% in the quarter. Drivers in the second half included
+      the Fed's return to rate hikes (September and December), core inflation rising to a three-year high, doubts about
+      the AI trade, and US–China chip-export tensions. Markets are closed today and reopen Monday 4 January.
+    why: "2027 begins with stocks in a downtrend, a Fed leaning toward more hikes, and a January rate decision that hinges on jobs and CPI data."
+    me: "The S&P's 6.14% is a benchmark for your 2026 results, including VTI. Your tech- and chip-heavy holdings faced the Nasdaq's 8.8% Q4 drop."
+    inference: "Our read: a positive year with a negative end. Momentum going into January is weak."
+    event_date: 2026-12-31
+    sources:
+      - {name: "TradingView — S&P 500 ends 2026 with 6% gain, weakest year since 2022", url: "https://www.tradingview.com/news/tradingview:bc713da30094b:0-spx-s-p-500-ends-2026-with-6-gain-as-us-equities-deliver-weakest-year-since-2022/", published: "2026-12-31"}
+      - {name: "Yahoo Finance (Reuters) — Factbox: S&P 500 advances for 2026 despite losses in final four months", url: "https://finance.yahoo.com/markets/world-indices/articles/factbox-p-500-advances-2026-234209562.html", published: "2026-12-31"}
+      - {name: "CNN — Wall Street just had its worst year since 2022", url: "https://www.cnn.com/2026/12/31/investing/us-stock-market-2026", published: "2026-12-31"}
+    scores: {personal: 9, impact: 8, magnitude: 6, timeliness: 10, actionability: 5}
+    tickers: [VTI]
+    qr: true
+
+world_in_brief:
+  - {text: "Markets are closed today for New Year's Day and reopen Monday 4 January.", src: "https://www.tradingview.com/news/tradingview:bc713da30094b:0-spx-s-p-500-ends-2026-with-6-gain-as-us-equities-deliver-weakest-year-since-2022/", published: "2026-12-31"}
+
+portfolio:
+  verification: []
+  developments: []
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Chips weak in Q4."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Chips weak in Q4."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "Dow +3.03% in 2026."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "Year-end."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "Nasdaq +5.38% in 2026."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "Nasdaq −8.8% in Q4."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "855K BTC (20 Dec)."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote moved to Q1 2027."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr approvals pending."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Moves with bitcoin."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "Q4 deliveries due early Jan."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P +6.14% in 2026."}
+  exposure_note: "Observation, not advice: the Nasdaq's 8.8% Q4 drop is the clearest measure of the pressure on your tech-heavy holdings late in 2026."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The latest reported 30-year rate is 7.23% (10 Dec, secondary source). A January Fed hike is widely expected."
+  sources:
+    - {name: "The Mortgage Reports — 10 Dec survey", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "2026 ended with the S&P up 6.14%, the Nasdaq 5.38% and the Dow 3.03%."
+    - "The S&P fell for four straight months, something unseen since 1941."
+    - "Markets reopen Monday; the jobs report is 8 Jan."
+  two_opportunities:
+    - title: "2026 scorecard"
+      detail: "Compare your portfolio's 2026 return with the S&P's 6.14%."
+    - title: "Set your 2027 profile"
+      detail: "Record your risk tolerance and time horizon so future editions can tailor ideas."
+  one_action: "Happy New Year. Write down your year-end portfolio value as your 2027 baseline. No trade suggested."
+  upcoming:
+    - {date: "Fri 1 Jan", event: "New Year's Day — markets closed"}
+    - {date: "Mon 4 Jan", event: "Markets reopen"}
+    - {date: "Fri 8 Jan", event: "December jobs report"}
+    - {date: "Wed 13 Jan", event: "December CPI"}
+    - {date: "26–27 Jan", event: "FOMC meeting"}
