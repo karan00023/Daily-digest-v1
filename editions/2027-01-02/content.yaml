@@ -1,0 +1,114 @@
+# The Kapoor Daily — Saturday, 2 January 2027 (Edition No. 67).
+# Researched 2027-01-02 ~06:05–06:15 EST via web search.
+
+edition:
+  date: 2027-01-02
+  number: 67
+  researched_at: "2027-01-02T06:15:00-05:00"
+  research_window: "29 Dec 2026 – 2 Jan 2027."
+  disclosure: >-
+    This newspaper is researched and written by Claude, an AI model made by Anthropic.
+  data_notes:
+    - "Tesla's Q4 delivery report was not out when we went to press. The figures below are analyst expectations, not results."
+    - "The consensus comes from Tesla's own compiled average of 28 analysts, published 29 Dec, as reported by the two outlets cited."
+    - "US markets were closed Friday and reopen Monday. Stock levels are the 31 Dec close."
+
+lead: tsla-q4-deliveries-preview
+
+market_snapshot:
+  - {label: "S&P 500",   value: "7,265.61", change: "+6.14% in 2026", as_of: "Thu 31 Dec close", src: "https://www.tradingview.com/news/tradingview:bc713da30094b:0-spx-s-p-500-ends-2026-with-6-gain-as-us-equities-deliver-weakest-year-since-2022/"}
+  - {label: "TSLA Q4 consensus", value: "481,871", change: "vs 486,532 in Q3", as_of: "Tesla-compiled, 29 Dec", src: "https://theevreport.com/tesla-q4-2026-delivery-consensus"}
+  - {label: "TSLA record bar", value: "≈483,901", change: "Q4 needed to beat 2023", as_of: "Full-year 2026", src: "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2"}
+  - {label: "Energy storage est.", value: "16.8 GWh", change: "vs 13.7 GWh Q3", as_of: "Consensus", src: "https://theevreport.com/tesla-q4-2026-delivery-consensus"}
+
+graphics: {}
+
+stories:
+  - id: tsla-q4-deliveries-preview
+    section: portfolio
+    kind: news
+    headline: "Tesla reports Q4 deliveries today: analysts expect about 482,000, just short of the number needed for a record year"
+    dek: "Tesla's own analyst consensus is 481,871, a little below Q3. A record 2026 would need about 483,900."
+    summary: >-
+      Tesla is due to report fourth-quarter and full-year 2026 deliveries today, Saturday 2 January. The company's
+      compiled average of 28 analysts, published 29 December, is 481,871 vehicles, with a median of 484,831. That is
+      slightly below Q3's 486,532 but about 15% above the 418,227 delivered in Q4 2025. Full-year expectations are about
+      1,805,986, just short of the 2023 record of 1,808,581. Tesla would need roughly 483,901 deliveries in Q4 to beat
+      it. Analysts also expect 16.8 GWh of energy-storage deployments, up from 13.7 GWh in Q3. The result lands while
+      markets are closed, so Monday is the first chance for the stock to react.
+    why: "Deliveries are Tesla's first hard number of the year. Whether it clears the record line will shape sentiment after a weak Q4 for tech."
+    me: "TSLA is one of your holdings. The result will be known today, but the stock can't trade on it until Monday."
+    inference: "Our read: the consensus sits right at the record line, so a small miss or beat could be framed very differently."
+    event_date: 2026-12-29
+    sources:
+      - {name: "The EV Report — Analysts expect Tesla to deliver 481,871 vehicles in Q4", url: "https://theevreport.com/tesla-q4-2026-delivery-consensus", published: "2026-12-29"}
+      - {name: "Not a Tesla App — Tesla Q4 2026 deliveries: what to expect on Jan. 2", url: "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2", published: "2026-12-30"}
+    scores: {personal: 10, impact: 6, magnitude: 6, timeliness: 10, actionability: 4}
+    tickers: [TSLA]
+    qr: true
+
+world_in_brief:
+  - {text: "2026 recap: the S&P 500 rose 6.14%, the Nasdaq 5.38% and the Dow 3.03%, the weakest year since 2022.", src: "https://finance.yahoo.com/markets/world-indices/articles/factbox-p-500-advances-2026-234209562.html", published: "2026-12-31"}
+
+portfolio:
+  verification: []
+  developments:
+    - ticker: TSLA
+      headline: "Q4 deliveries due today; consensus 481,871"
+      what: "The record-year line is about 483,901. Energy storage estimate is 16.8 GWh."
+      signal: neutral
+      horizon: "Monday reaction"
+      materiality: high
+      consider: "Compare the result with 481,871 and 483,901 when it's released. No trade suggested."
+      labels: [fact]
+      sources:
+        - {name: "The EV Report", url: "https://theevreport.com/tesla-q4-2026-delivery-consensus", published: "2026-12-29"}
+  watchlist:
+    - {ticker: AMD,   last: "unavailable", as_of: "", note: "Chips weak in Q4."}
+    - {ticker: AVGO,  last: "unavailable", as_of: "", note: "Chips weak in Q4."}
+    - {ticker: FDRXX, last: "$1.00 NAV (target)", as_of: "—", note: "Cash."}
+    - {ticker: GE,    last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: GLD,   last: "unavailable", as_of: "", note: "No new data."}
+    - {ticker: GOOGL, last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IBM,   last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: IDEXQ, last: "unavailable", as_of: "", note: "No new filing found."}
+    - {ticker: MSFT,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: MSTR,  last: "unavailable", as_of: "", note: "855K BTC (20 Dec)."}
+    - {ticker: OCGN,  last: "unavailable", as_of: "", note: "Vote moved to Q1 2027."}
+    - {ticker: ORCL,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: RCAT,  last: "unavailable", as_of: "", note: "Steyr approvals pending."}
+    - {ticker: RIOT,  last: "unavailable", as_of: "", note: "Monthly update usually early in the month."}
+    - {ticker: SPCX,  last: "unavailable", as_of: "", note: "No company news."}
+    - {ticker: TSLA,  last: "unavailable", as_of: "", note: "Q4 deliveries due today."}
+    - {ticker: VTI,   last: "unavailable", as_of: "", note: "S&P +6.14% in 2026."}
+  exposure_note: "Observation, not advice: TSLA is the only holding with a major data release while markets are closed."
+
+realestate:
+  criteria_text: "≥4,000 sq ft lot · ≤$250,000 · ≤30 min drive to the Holland Tunnel (Manhattan side) · safe area with development potential"
+  matches: []
+  no_match_note: "No new verified listing today."
+  market_reality: "The latest reported 30-year rate is 7.23% (10 Dec, secondary source). A January Fed hike is widely expected."
+  sources:
+    - {name: "The Mortgage Reports — 10 Dec survey", url: "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026", published: "2026-12-10"}
+
+research:
+  preface: "No new ideas today. Position sizing needs your risk profile, which isn't on file."
+  ideas: []
+
+action_board:
+  three_things:
+    - "Tesla reports Q4 deliveries today; consensus is 481,871."
+    - "A record 2026 for Tesla would need about 483,900 in Q4."
+    - "Markets reopen Monday; the jobs report is 8 Jan."
+  two_opportunities:
+    - title: "TSLA result check"
+      detail: "Compare today's figure with 481,871 (consensus) and 483,901 (record line)."
+    - title: "2027 profile"
+      detail: "Record your risk tolerance and time horizon so ideas can be tailored."
+  one_action: "Check Tesla's delivery release later today. No trade suggested."
+  upcoming:
+    - {date: "Sat 2 Jan", event: "Tesla Q4 deliveries"}
+    - {date: "Mon 4 Jan", event: "Markets reopen"}
+    - {date: "Fri 8 Jan", event: "December jobs report"}
+    - {date: "Wed 13 Jan", event: "December CPI"}
+    - {date: "26–27 Jan", event: "FOMC meeting"}
